@@ -1,0 +1,2940 @@
+9/12/25, 10:02 AM - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. Learn more.
+1/23/25, 2:35 PM - Raj Marketing created group "Raj Data Engineer Requirements "
+9/12/25, 10:02 AM - Raj Marketing added you
+9/12/25, 10:03 AM - Raj Marketing: AIOps Engineer
+
+Reston VA or Philadelphia PA (onsite) - 3 to 4 days
+
+$50/hr on C2C // $45/hr on W2
+
+Must Have Skills
+
+Skill 1 Yrs of Exp AI/ML
+
+Skill 2 Yrs of Exp Operations
+
+Skill 3 Yrs of Exp PYTHON
+
+Skill 4 Yrs of Exp -LANGCHAIN, AWS
+
+Job Description
+
+Experience in AI Development, MLOps, or a similar role with a focus on AI/ML operations.
+
+Proficiency in Python for scripting, automation, and backend development.
+
+Hands-on experience with agentic tools or frameworks (e.g., LangChain, AutoGen, or similar concepts for building autonomous agents).
+
+Solid experience integrating AI agents with various data sources, including Elasticsearch, SQL and NoSQL databases, as well as platforms like Jira, Confluence (Wiki), and Git
+
+Demonstrable experience with AWS operational support, including a deep understanding of core AWS services.
+
+Proficiency in Infrastructure as Code (IaC) using either Terraform or Ansible.
+
+Experience with CI/CD pipelines and version control systems (e.g., Git).
+
+Familiarity with containerization technologies (e.g., Docker, Kubernetes).
+
+Strong communication and collaboration abilities, with the capacity to explain complex technical concepts to diverse audiences.
+
+Ability to work independently and as part of a cross-functional team in a fast-paced environment
+share profiles at recruit@rpconsultingindia.in.net
+9/12/25, 10:03 AM - Raj Marketing: AI Developer
+
+Location: Harrisburg, PA
+
+Duration: 12+ months
+
+Phone/Skype Hire. Mostly remote with some onsite presence
+
+Experience Required
+
+Solid understanding of user-centered design principles, excellent visual design skills, great technical know-how, and a proven expertise in interaction design.
+
+Ability to produce great ideas and can express them in a variety of different ways, be it a whiteboard, Adobe, Paper & Crayons, Wire frames, etc. Able to interpret the teams ideas and translate those into presentable documents.
+
+Have a creative eye and a keen sense for color, typography, layout, and usability.
+
+Ability to come up with ideas and UI's that marry business problems, customer needs and innovation all in a useful package.
+
+Proven experience in utilizing configuration management tools, design tools, debugging tools, and any other environment specific tools necessary to create, test, and implement an application.
+
+Proven experience in working in a team environment.
+
+Proven experience in completing assigned tasks.
+
+Proven experience in providing excellent written and verbal communication skills to develop new business process and programming solutions as directed by business and technical stakeholders.
+
+Proven experience in analyzing and designing enhancements, development programs, and/or required fixes to production problems.
+
+Proven experience in determining time estimates and schedule for work.
+
+Proven experience in working with users to ensure that solutions meet business requirements.
+
+Proven experience in anticipating, identifying, tracking, and resolving issues and risks affecting own work and work of the Application Team.
+
+Proven experience in determining time estimates and schedule for own work and resolving issues in a timely manner.
+
+Proven experience in identifying and tracking issues, risks, and action items.
+
+Proven experience in ongoing process improvement.
+
+Proven experience in detailed functional and process knowledge.
+
+Proven experience in utilizing deep modeling, design, and coding skills.
+
+Proven experience in providing expertise in one or more database environments.
+
+Proven track record of hands-on technical design and code work within large complex systems.
+
+Proven experience in supporting installation of application releases into production.
+
+Proven hands-on technical work with a variety of technologies.
+
+Demonstrated technical expertise integrating a variety of diverse technical environments and cross-platform technologies.
+
+Proven experience mentoring and performing supervisory functions for technical teams.
+
+Able to make best practice recommendations based on past work.
+
+Proven ability to present complex technical constructs to business and non-technical users.
+
+Proven ability to collaborate with business users, project managers and technical architects.
+
+Proven ability to follow quality standards.
+
+Knowledge of AI Tools - specifically GitHub Copilot, Machine Learning, Retrieval-Augmented Generation (RAG), and AI Agents
+
+        Must be proficient and have knowledge of Cloud Technologies specifically Azure, Git, CI/CD pipelines, Docker, Kubernetes, and Function Apps, and LaMDA
+
+        Proven experience with .Net programming and C#
+
+        Must have knowledge and be able to create Powershell scripts
+
+      Knowledge in the following areas would be a plus: Test Automation (Playwright and MCP), Cloud Messaging (Azure Events, Kafka)
+
+Demonstrated experience with an application development methodology along with experience in database modeling and design.
+
+Excellent oral and written communication skills
+
+Skills Needed
+
+AI Tools - specifically GitHub Copilot, Machine Learning, Retrieval-Augmented Generation (RAG), and AI Agents       Required              2             Years
+
+Knowledge of Cloud Technologies specifically Azure, Git, CI/CD pipelines, Docker, Kubernetes, and Function Apps, and LaMDA  Required              2             Years
+
+.Net programming and C#            Required              2             Years
+
+Powershell scripts            Required              2             Years
+
+Test Automation (Playwright and MCP), Cloud Messaging (Azure Events, Kafka)     Nice to have                              
+
+Database modeling and design    Required              2             Years
+
+Thanks & Regards
+
+Adarsh Sharma
+
+Software People Inc.
+
+Adarsh.Sharma@softwarepeople.us
+9/12/25, 10:03 AM - Raj Marketing: Sr. Gen AI / ML Engineer
+raviteja@limelightlogic.com
+9/12/25, 10:03 AM - Raj Marketing: 📢 Hiring: Data Scientist | Plano, TX (Onsite)
+📍Location – GA, TX, WA
+
+ 🚫 Local candidates only – In-person interview required
+
+🔍 Key Skills:
+Python, ML (supervised/unsupervised), LLMs (OpenAI, Hugging Face),
+ Generative AI, NLP, PySpark, Databricks, React, MongoDB, REST APIs, SQL
+
+Email: roshan@infinitysolutions.ca
+9/12/25, 10:27 AM - Raj Marketing: Washington
+5 AI/ML Roles
+nagella.tanya@vervenest.com
+9/12/25, 10:27 AM - Raj Marketing: We are looking for Azure Data Engineer - Eden Prairie, MN (Onsite) - Contract (USA)
+
+
+If you are interested, kindly share your updated resume to dhanasekaran@eitprofessionals.com
+9/12/25, 10:27 AM - Raj Marketing: Job Title: Data Engineer (Ex-Capital One) (Offer Role) (8 Openings)
+Location: Plano TX, Richmond VA or Chicago IL (Hybrid)
+Duration: 6 month + extensions
+Interview: Video
+Python, Databricks, Snowflake, and AWS is required.
+
+Send me the profile on manoj.sharma@rulesiq.com
+9/12/25, 10:27 AM - Raj Marketing: 🔹 Position: Data Engineer
+🔹 Location: Sunnyvale, CA (Onsite/Hybrid)
+🔹 Duration: 12+ Months Contract
+Requirements:
+✅ Strong hands-on experience with Python for data engineering & automation
+✅ Expertise in ETL/ELT pipelines, SQL, and data integration
+✅ Experience with big data platforms (Spark, Hive, Hadoop) is a plus
+✅ Familiarity with cloud technologies (AWS / GCP / Azure)
+✅ Must have Walmart project/client experience
+📧 Interested? Share your updated resume at jayanth.sai@signitives.net
+9/12/25, 10:27 AM - Raj Marketing: Role: Data Engineer
+Location : Salisbury, Maryland
+
+ 
+
+Please find the JD for this role and also the feedbacks received from previous candidates.
+
+ 
+
+Should have in depth experience in Data Warehousing and ETL development.
+Collaborate with business and technology teams to bridge the gap between functional requirements and technical execution.
+Collaboration with stakeholders, including data engineers and IT teams, ensures robust data solutions that meet both current and future business needs.
+Partner with various internal business and technical stakeholders to identify use cases, gather requirements, and deliver business intelligence solutions.
+Conduct research on data from key business systems, liaise with IT to ingest data using Dataiku into Snowflake, assess data quality, and architect data models and pipelines.
+Develop dashboards to facilitate ongoing delivery of information and insights to internal business stakeholders.
+Serve as a 'Business Coach' to drive business teams towards self-service. Prioritize use cases by developing matrices and explaining the rationale.
+Demonstrate the ability to work with senior stakeholders from businesses to understand their requirements and create business requirement documents and other functional deliverables
+Optimize data models for performance and scalability, supporting real-time analytics and reporting.
+Designing solutions to integrate data from various sources within the organization.
+Optimizing data systems for improved performance, ensuring that data can be accessed and processed efficiently.
+Understanding organizational data strategy and aligning future builds within the scope of data strategy.
+ 
+
+Tech Stack : Power, Snowflake & Having DataIKu is a Plus
+
+ 
+
+
+Thanks & Regards
+
+
+
+Logo
+Princy Mary Thomas
+US IT Recruiter
+princym@vilwaatech.com
+Desk: 732 361 2852 Ext 107
+Vilwaa (Formerly "Hecta Data")
+Princeston| Chennai | Bangalore |Mumbai
+www.vilwaatech.com
+SBE/MWBE Certified | E-Verified Employer
+9/12/25, 10:27 AM - Raj Marketing: Position: Data Scientist (Must Experience on general marketing analytics and 
+e-commerce)
+ Location: Remote
+Visa ALL
+We are seeking an experienced Data Scientist with strong expertise in the music and entertainment domain. The ideal candidate should have a proven track record in applying advanced analytics, machine learning, and data modeling techniques to solve business challenges in areas such as music streaming, audience engagement, recommendation systems, artist performance analytics, and entertainment content insights.
+Key Requirements:
+Solid experience as a Data Scientist with hands-on work in Python, R, SQL, and ML frameworks (TensorFlow, PyTorch, Scikit-learn, etc.).
+Prior domain knowledge in music and entertainment—understanding of industry data (streaming platforms, user engagement metrics, digital distribution, royalties, metadata).
+Experience building recommendation engines, predictive models, and audience segmentation strategies tailored to entertainment use cases.
+Strong statistical and analytical skills to derive insights from structured and unstructured data.
+Ability to communicate insights effectively to both technical and non-technical stakeholders.
+Nice to Have:
+Experience with cloud platforms (AWS, GCP, or Azure).
+Familiarity with NLP, audio analysis, or content recommendation algorithms.
+Knowledge of consumer behavior analytics in the media/entertainment sector.
+sanjay@trianotechnologies.com
+9/12/25, 10:46 AM - Raj Marketing: Actively hiring for AI DevOps Engineer. If you have any consultant, kindly share the details to yokeshwaran@sohosqs.com.
+
+Position: AI DevOps Engineer
+Location: Iselin, NJ (Looking for local candidate)
+Duration: Contract
+Experience – 12+ years
+
+Skills: AI models, AI/ML, Python, Java, AWS, Azure, GCP, DAST/SAST/IAST, RAG
+9/12/25, 10:46 AM - Raj Marketing: Role: Lead Data Engineer
+Location: Dallas, TX (Day 1 Onsite) NEEDED LOCALS
+EXPERIENCE - 12+
+IN PERSON INERVIEW
+H1B VISA
+Job Description:
+Required Qualifications
+5+ years of experience in data engineering or a similar role.
+Proficiency in SQL, Python, and Automation.
+Hands-on experience with Databricks, Snowflake, and Azure cloud services (e.g., Azure Data Lake, Azure Data Factory, Azure Functions).
+Strong understanding of data modeling, data warehousing, and ETL/ELT best practices.
+Experience with version control and CI/CD practices.
+Strong problem-solving skills and ability to work independently in a fast-paced environment
+ 
+Key Responsibilities
+Design, develop, and optimize robust ETL/ELT pipelines using Databricks, Python and SQL.
+Write clean, efficient, and reusable code in SQL & Python for data transformation and automation.
+Collaborate with business stakeholders to understand data needs and deliver high-quality solutions.
+Ensure data quality, integrity, and governance across all data platforms.
+Monitor and troubleshoot data workflows and performance issues.
+Reach out me: dugyaladugyala.saikiran@staffbees.com
+9/12/25, 10:46 AM - Raj Marketing: Hiring: Data Analyst III | Santa Clara, CA (Hybrid) Local candidates only
+
+We are seeking a Data Analyst III for a hybrid role in Santa Clara, CA (3 days onsite, local only). You’ll build and automate advanced Excel models (VBA), write SQL queries (GCP), create dashboards in Excel/Tableau, and support supply chain planning with forecasting and inventory analysis. Strong Excel/SQL, large-dataset experience, and excellent analytical/communication skills required; supply chain knowledge is a plus. Visa: USC/GC/H1B | Interview: virtual + in-person with assessment.
+
+ Send your resume to adarsh.malik@centstone.com
+9/12/25, 10:46 AM - Raj Marketing: Role - junior hashtag#AIML Engineer 
+Location - hashtag#Charlotte or hashtag#Malvern
+ 
+ hashtag#Python, Experience integrating with hashtag#Bedrock, Experience with our observability tools (hashtag#Splunk hashtag#Honeycomb, hashtag#CloudWatch), hashtag#React would be a plus. 
+Asign Digital LLC
+
+Kindly send me your updated resume at Monika@asigndigital.com
+9/12/25, 10:46 AM - Raj Marketing: 🔹 Sr. Data Engineer (H1B, 10 yrs)
+Skills: Hadoop, Data Lakes, SQL/NoSQL
+Location: Remote / Hybrid
+📧 Email: alekya.b@amstecs.com
+9/12/25, 11:15 AM - Raj Marketing: 'Joy Das' via C2C Direct Requirements Unsubscribe
+8:30 PM (14 minutes ago)
+to
+
+Jr.AI/ML Engineer 
+
+Role may sit in Charlotte ,NC
+
+Rate:45/hr on C2C
+
+Visa: Open
+
+Key skills:
+
+Python, Experience integrating with Bedrock, Experience with our observability tools (Splunk, Honeycomb, CloudWatch), React would be a plus.
+
+Important:
+All Vanguard roles are Hybrid.  Contractors must be in the office every Tue/Wed/Thu. Mon/Fri are remote.
+
+Job Description:
+We’re looking for a hands-on engineer to help build and support an internal AI tool designed to enhance the daily workflows of our Site Reliability Engineers (SREs). You'll work closely with the engineering team to integrate AI capabilities into our observability stack and improve operational efficiency.
+
+Responsibilities
+Collaborate with developers and SREs to design and implement AI-driven solutions.
+Integrate the AI tool with existing observability platforms (e.g., Splunk, Honeycomb, CloudWatch).
+Work with Amazon Bedrock and other foundational models to power AI features.
+Contribute to both backend and frontend components (React experience is a plus).
+Write clean, maintainable code and participate in code reviews.
+Identify and resolve performance and integration issues.
+
+Qualifications
+Strong experience with Python, especially in AI/ML applications or tooling.
+Familiarity with Amazon Bedrock or similar foundational model platforms.
+Experience working with observability tools like Splunk, Honeycomb, and CloudWatch.
+Exposure to or interest in React and frontend development.
+Ability to work cross-functionally and communicate effectively with technical teams.
+
+ 
+
+ 
+
+ 
+
+Thanks & Regards,
+
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+TechTalent Solutions
+
+ 
+
+
+ 
+
+
+JOY DAS
+Technical Recruiter
+TechTalent Solutions LLC
+📞 737-200-7837  (Text/Call)
+📧 Joy@techtalentsol.com
+🌐 https://techtalentsolutionsllc.com
+9/12/25, 12:05 PM - Raj Marketing: Job Role: Azure AI Engineer
+Location - Alpharetta, Georgia (2-3 days in the office or upon request)
+Client - Delta Dental Insurance
+Must have Skills 
+*Qualifications:
+*Bachelor's or Master's degree in Computer Science, Engineering, or a related field.
+*Proven experience as an Azure AI Engineer or similar role.
+*Hands-on experience with Azure AI services, including Azure AI Document Intelligence, Azure AI Vision, Azure AI Language, Azure AI Translator, and Azure OpenAI Service.
+*Strong programming skills in languages such as Python, C#, or Java.
+*Experience with machine learning frameworks and libraries.
+*Knowledge of cloud computing and Azure infrastructure.
+*Excellent problem-solving and analytical skills.
+*Strong communication and collaboration abilities.
+*Preferred Qualifications:
+*Azure certifications (e.g., Azure AI Engineer Associate, Azure Solutions Architect).
+*Experience with DevOps practices and tools.
+*Familiarity with data engineering and data science concepts.
+*Knowledge of natural language processing (NLP) and computer vision techniques.
+Nice to have
+*The ideal candidate will be a visionary thinker with a passion for leveraging technology to transform healthcare delivery. They should have excellent communication skills to collaborate with diverse stakeholders and the ability to translate complex technical concepts into actionable solutions for healthcare providers.
+
+
+Best Regards & Wishing
+Priya
+ Recruiter
+priya@sevenhillsgrouptech.com
+9/12/25, 12:05 PM - Raj Marketing: Hello 
+
+I hope you are doing well 
+Contact Opportunity
+
+Position -: AI /ML Engineer 
+Skills - Traditional Modling, ML, NLP
+
+Exp - 10+ Year 
+Location -Bellevue WA (Hybrid) 
+If Anybody have Good Profile Please Share me at - bavita@Smartitframe.com
+9/12/25, 12:05 PM - Raj Marketing: Currently, we are looking for talented resources for one of our listed clients. If interested, please reply to me with your updated resume to srikanth@flairtechsolutions.com
+ 
+Job Title: GCP ML Engineer
+Location: Remote 
+Duration: Long Term
+
+
+Job Description:
+·      Relevant tools (Vertex AI, GCP, cloud)
+·      Data pipelines / ETL / feature engineering (as part of ML lifecycle)
+·      Strong coding (Python, production-ready)
+·      Full ML lifecycle (modeling → deployment → monitoring)
+·      Need GCP ML certification
+--
+Best Regards,
+Srikanth
+ Recruiter| Flairtech Solutions Inc
+E- Mail : srikanth@flairtechsolutions.com
+9/12/25, 12:05 PM - Raj Marketing: 🚀 Hiring Alert – Data Engineer 🚀
+We are looking for an experienced Data Engineer to join our team in Eden Prairie, MN (Onsite).
+📍 Location: Eden Prairie, MN (Onsite)
+ 👤 Candidate Preference: OPT candidates local to MN will work
+ 💼 Experience: 6–8 Years
+🔑 Key Skills:
+Python
+Azure
+ADF (Azure Data Factory)
+Databricks
+Spark
+If you or someone in your network is interested, feel free to connect with me or share profiles at nitin.k@e-solutionsinc.com
+ / 📞 408-451-1989.
+9/12/25, 12:05 PM - Raj Marketing: Data Engineer 
+Location: Eden Prairie, MN (Onsite)
+
+Contract Opportunity
+
+Skills:
+• Strong in Python
+• Experience with data engineering – Tools ADF, Databricks, Spark, Azure function, python data libraries ( numpy, pandas etc)
+• Proficient in developing RESTful and SOAP web services
+
+Share only relevant profiles !
+Please share resume to amit.k@veridiants.com
+9/12/25, 12:05 PM - Raj Marketing: Role: Sr Data Analyst
+Job location – Mclean VA
+Ex: 10+ years
+ONLY PRIOR CAPITAL ONE CONTRACTORS
+On C2C
+Need Sr data analyst with Project management experience(40% DA & 60% PM)
+Some project management skills (set up meetings, create agenda, take notes, follow up, report status)
+Communication up to Sr Director level frequently
+Core DA Skills
+Python – google slides/sheets and docs – she needs someone to be able to follow and execute the code and make modifications
+SQL - Snowflake
+AWS (S3)
+Databricks
+Tableau
+Some project management skills (set up meetings, create agenda, take notes, follow up, report status)
+Communication up to Sr Director level frequently
+Team structure – they are in cry-review –Current team is 10 DAs and they report up to internal customers (40+ customers – consider them as almost BAs for CapOne’s clients). They provide credit risk info and performance monitoring dashboards to support internal customers. They need someone with strong Python experience, coding for data analysis and Dashboards (tableau). The role is 40% hands on work as a DA, 60% of the time is mentoring team members and managing the team members, quality checks and experience. She is looking for strong DA with some PM experience not the other way around. This person will still need to be very hands on with Data Analysis and mapping.
+Mail: achuthpuli@gmail.com
+9/12/25, 12:05 PM - Raj Marketing: Role: Machine Learning Engineer(100% Interview)
+Need GCP and ML Certified candidates.
+Location: Remote
+LinkedIn: Before 2017
+Visa: Only H1B/C2C
+
+Relevant tools (Vertex AI, GCP, cloud)
+ •  Data pipelines / ETL / feature engineering (as part of ML lifecycle)
+ •  Strong coding (Python, production-ready)
+ •  Full ML lifecycle (modeling → deployment → monitoring)
+reach out: daniel@brillastechnologies.com
+9/12/25, 12:05 PM - Raj Marketing: 🚀 We’re Hiring: Data Engineer (MarTech Skill Mandatory)
+Location: Dallas, TX (Hybrid – 3 days onsite)
+We’re seeking an experienced Data Engineer (8–12+ yrs) with mandatory MarTech expertise, along with strong skills in CDP & Data Warehousing.
+
+🔹 Key Skills (Must Have):
+MarTech, Customer Data Platforms (CDP)
+Snowflake (data ingestion, transformation, orchestration)
+SQL & Python for automation
+ETL/ELT, Data Pipelines, Apache Airflow
+Real-time & batch processing (Kafka, Spark, Flink, Kinesis)
+Azure Cloud (Event Hubs, Snowflake integration)
+
+
+
+ Sumansha
+Technical Recruiter - iFlow Inc.
+sumansha@iflowglobal.com
+9/12/25, 12:05 PM - Raj Marketing: AL/ML Engineer - Need Local candidates only
+Location: Reston, VA
+
+Experience in DevOps, MLOps, or a similar role with a focus on AI/ML operations DevOps, MLOps, AI/ML Operations, Python, AWS
+Programming & Scripting:
+Proficiency in Python for scripting, automation, and backend development
+
+Agentic & Autonomous Systems:
+Hands-on experience with agentic tools or frameworks such as:
+LangChain
+AutoGen
+Similar autonomous agent-building concepts
+
+Cloud & Infrastructure:
+Strong operational support experience with AWS and core AWS services
+Proficiency in Infrastructure as Code (IaC) using:
+Terraform
+Ansible
+Familiarity with containerization technologies:
+Docker
+Kubernetes
+
+Monitoring & Analytics:
+Solid understanding and experience with Elasticsearch for logging, monitoring, and analytics
+
+DevOps & CI/CD:
+Experience with CI/CD pipelines
+Proficiency with version control systems (e.g., Git)
+
+Networking & Security:
+Knowledge of networking concepts
+Understanding of security best practices and IAM within AWS
+
+Soft Skills:
+Excellent problem-solving, analytical, and troubleshooting abilities
+Strong communication and collaboration skills
+Ability to explain complex technical concepts to diverse audiences
+Capable of working independently and within cross-functional teams in fast-paced environments
+ 
+Interested candidates can send their resumes to shailendra@alphasynopsys.com
+9/12/25, 12:05 PM - Raj Marketing: Role: AWS Data Engineer
+Location: Mountain View CA (100% onsite)
+Contract
+
+Must Have: hashtag#DataEngineering, hashtag#AWS hashtag#Infrastructure, hashtag#Python Spark, hashtag#SQL, hashtag#Databricks, hashtag#Privacera, hashtag#Starburst, hashtag#Hive, hashtag#Glue, hashtag#UnityCatalogs, hashtag#AWSLambda, hashtag#Python
+
+Please reach me at noman@uniteditinc.com
+9/12/25, 12:05 PM - Raj Marketing: 🔹 Position: Data Engineer with Python
+🔹 Location: Sunnyvale, CA (Onsite/Hybrid)
+🔹 Duration: 12+ Months Contract
+
+Requirements:
+✅ Strong hands-on experience with Python for data engineering & automation
+✅ Expertise in ETL/ELT pipelines, SQL, and data integration
+✅ Experience with big data platforms (Spark, Hive, Hadoop) is a plus
+✅ Familiarity with cloud technologies (AWS / GCP / Azure)
+✅ Must have Walmart project/client experience
+📧 Interested? Share your updated resume at avinash.p@signitives.net
+9/12/25, 12:05 PM - Raj Marketing: 🚀 We’re Hiring: Data Engineer (Remote) 🚀
+Are you an experienced Data Engineer with 5+ years of experience? Join our dynamic team and take ownership of the full Data Project Lifecycle – from acquiring and organizing data to analyzing and delivering actionable insights.
+What you’ll do:
+Build and shape architecture for new data products and features.
+Work hands-on with core data platforms and tools like Python, PySpark, SQL, and ML libraries.
+Collaborate with data analysts and data scientists to drive impactful data initiatives.
+Implement and maintain Azure-based solutions (Databricks, Data Factory, DevOps) with CI/CD best practices.
+Ensure robust data security, API/web service integration, and reliable delivery architecture.
+Why you’ll love this role:
+End-to-end ownership of data projects
+Exposure to cutting-edge Big Data and Machine Learning technologies
+Remote work flexibility with a collaborative, innovative team
+If you’re ready to take your data engineering skills to the next level and make a real impact, we’d love to hear from you!
+📧 Apply or connect: rishabh.y@apideltech.com
+9/12/25, 12:05 PM - Raj Marketing: Please share resume at vaishnavi.yadav@nityo.com
+
+Data Engineer 
+Location: Eden Prairie, MN (Onsite)
+
+Skills:
+Strong in Python
+Experience with data engineering – Tools ADF, Databricks, Spark, Azure function, python data libraries ( numpy, pandas etc)
+Proficient in developing RESTful and SOAP web services
+9/12/25, 12:05 PM - Raj Marketing: Hello,
+Kindly share profile for below
+
+Shweta@techtalentsol.com
+
+junior AI/ML Engineer 
+Role may sit in Charlotte,NC or Malvern, PA(hybrid)
+Rate:45/hr on C2C
+Visa: Open
+ 
+ Key skills:
+ 
+Python, Experience integrating with Bedrock, Experience with our observability tools (Splunk, Honeycomb, CloudWatch), React would be a plus. 
+ 
+ Important:
+ Contractors must be in the office every Tue/Wed/Thu. Mon/Fri are remote. 
+ 
+ Job Description: 
+ We’re looking for a hands-on engineer to help build and support an internal AI tool designed to enhance the daily workflows of our Site Reliability Engineers (SREs). You'll work closely with the engineering team to integrate AI capabilities into our observability stack and improve operational efficiency.
+ 
+ Responsibilities
+ Collaborate with developers and SREs to design and implement AI-driven solutions.
+ Integrate the AI tool with existing observability platforms (e.g., Splunk, Honeycomb, CloudWatch).
+ Work with Amazon Bedrock and other foundational models to power AI features.
+ Contribute to both backend and frontend components (React experience is a plus).
+ Write clean, maintainable code and participate in code reviews.
+ Identify and resolve performance and integration issues.
+Qualifications
+ Strong experience with Python, especially in AI/ML applications or tooling.
+ Familiarity with Amazon Bedrock or similar foundational model platforms.
+ Experience working with observability tools like Splunk, Honeycomb, and CloudWatch.
+ Exposure to or interest in React and frontend development.
+ Ability to work cross-functionally and communicate effectively with technical teams.
+9/12/25, 12:05 PM - Raj Marketing: 📢 We’re Hiring! Mid-Level Data Analyst
+ 📍 McLean, VA | Hybrid (hashtag#Need_Local_Candidate)
+
+✅ Skills Required:
+ • SQL – required
+ • Python – required
+ • Tableau, Snowflake, Databricks – preferred
+ ✅ Lead meetings & gather data requirements
+ ✅ Data governance & metadata registration
+ ✅ ETL testing and validation
+ ✅ Build dashboards & reports
+ ✅ Strong communication skills
+ ⭐ Ex-Capone experience highly preferred!
+
+Interested? Let’s connect! Raj.singh@srmidigital.com
+9/12/25, 12:05 PM - Raj Marketing: sourav.s@asigndigital.com
+
+
+
+Title : Junior AI/ML Engineer
+
+Location : Charlotte, NC or Malvern, PA (Hybrid)
+9/12/25, 12:05 PM - Raj Marketing: Role: AI/LLM/Prompt Context Engineer – Full stack Python (AI Agents, LangGraph)
+ Location: (Atlanta, GA) Or (Dallas, TX) Or (Seattle, WA)
+ 
+Skills: Python, Lang Graph, cloud platforms
+
+ Please share related and updated CV to bellow mentioned Email
+ Naidu.kovagapu@kodeva.com
+9/12/25, 12:05 PM - Raj Marketing: We are looking hashtag#AI/hashtag#ML hashtag#Engineer
+ Job ID: 09112025RW1
+ Location: Charlotte, NC or Malvern, PA (Onsite)
+ Work Hours: EST time zone (non-locals acceptable)
+contract
+ About the Role
+We’re seeking a hands-on hashtag#AI/hashtag#MLEngineer to help build and support an internal AI tool designed to enhance the daily workflows of our Site Reliability Engineers (SREs). This engineer will integrate AI capabilities into our observability stack and help improve operational efficiency.
+
+Responsibilities
+Collaborate with developers and SREs to design and implement hashtag#AIdrivensolutions.
+Integrate AI capabilities with observability platforms (hashtag#Splunk, hashtag#Honeycomb, hashtag#CloudWatch).
+Work with hashtag#AmazonBedrock and other foundational models to power AI features.
+Contribute to both hashtag#backend and (optionally) hashtag#frontend development (hashtag#React experience a plus).
+Write clean, maintainable code and participate in code reviews.
+Troubleshoot and resolve performance and integration issues.
+
+Qualifications
+Strong hashtag#Python experience, ideally in AI/ML applications or tooling.
+Familiarity with hashtag#AmazonBedrock or similar foundational model platforms.
+Experience with observability tools (hashtag#Splunk, hashtag#Honeycomb, hashtag#CloudWatch).
+Exposure to or interest in hashtag#React/ hashtag#frontenddevelopment
+
+.mention candidate location and visa status
+Share the resume to kavin@rdsolutionsinc.com
+9/12/25, 12:05 PM - Raj Marketing: please share your profile at : Deeksha@techtalentsol.com
+
+Job Title :       junior AI/ML Engineer 
+Location :      Charlotte or Malvern.
+Rate:              45/hr on C2C
+
+ 
+ Key skills:
+ 
+ Python, Experience integrating with Bedrock, Experience with our observability tools (Splunk, Honeycomb, CloudWatch), React would be a plus. 
+ 
+ Important:
+ All Vanguard roles are Hybrid. Contractors must be in the office every Tue/Wed/Thu. Mon/Fri are remote.
+9/12/25, 12:05 PM - Raj Marketing: 2. Data Engineer with Java and Spark -- C2C -- Wilmington, DE (Need 12+ years)
+
+Thanks & Regards,
+Balamurali - VY Systems Inc
+Email: balamurali@vysystems.jobs
+9/12/25, 12:05 PM - Raj Marketing: 🚀 We’re Hiring: Sr. Data Scientist / AI-ML Engineer
+📍 Location: Westerville, OH (Onsite)
+ ⏳ Duration: Long Term
+We are looking for an experienced Sr. Data Scientist / AI-ML Engineer with strong expertise in anomaly detection, statistical modeling, and machine learning (classification, clustering, time-series, Generative AI, MLOps on AWS).
+🔹 Key Skills:
+10+ years in Data Science / AI / ML Engineering
+Python, R, Scala (NumPy, Pandas, Scikit-learn, PyTorch, TensorFlow)
+Anomaly detection (supervised, unsupervised, hybrid)
+SQL, Spark, Large-scale data processing
+Statistical modeling, regression, variance analysis
+Generative AI & MLOps (AWS preferred)
+If this opportunity excites you, share your updated resume with me at Dileep.y@saranshinc.com
+9/12/25, 12:05 PM - Raj Marketing: Job Title : Data Scientist
+Location : Charlotte, NC & Addison, TX
+Duration : 12+Month Contract 
+Interview process: Video
+Years of Experience required : 5+ Yrs
+
+Must Have skills: AI/ML + Python
+
+
+sakshiv@absoluting.com
+9/12/25, 12:05 PM - Raj Marketing: Job Description: Senior AI/ML Engineer
+Dallas TX, Santa Clara CA 
+
+Job Description :
+The ideal candidate will be responsible for defining, designing, and implementing enterprise-level data architectures that enable AI/ML applications and analytics at scale. You will work closely with executive leadership, data engineers, scientists, and business teams to drive data strategy, governance, and advanced analytics capabilities.
+Soft Skills:
+• Proven leadership and strategic decision-making skills.
+• Ability to work with executive stakeholders and influence technical direction.
+• Excellent communication, collaboration, and team mentorship skills.
+• Passion for data-driven innovation and emerging AI/ML trends.
+
+Drop your resumes at farhath.s@sparktekusa.com
+9/12/25, 12:05 PM - Raj Marketing: #C2C hashtag#Hiring 
+Position : hashtag#GenAI Application Engineer 
+Location : Austin, TX or Sunnyvale, CA ( Locals Preferred ) 
+Experience : 10+ Years 
+Visa : H1B Only 
+
+Skills : 
+Must have: GenAI, LLM, LangChain, RAG pipelines, vector DBs, Agentic AI, LangGraph
+
+Share resumes : lokesh.dara@atvsllc.com
+9/12/25, 12:05 PM - Raj Marketing: Hi Bench Sales Recruiters
+
+If you are having Devops resume with "Data Engineer" Experience local to Maryland or Virginia please drop the resume to aparveen@saleminfotech.com
+
+It is a contract role -c2c
+
+Only local to Maryland or Virginia will be considered
+9/12/25, 12:05 PM - Raj Marketing: Hi Connection, 
+Hope you are doing well today , 
+we have a role of 
+Role: AIML Architect and AIML Senior Architect 
+Location: Hartford, CT (Onsite) 
+Hiring mode : Contract
+
+Skill: hashtag#AI/ML , hashtag#MlOPS, hashtag#GCP, hashtag#Vertex AI
+
+Thanks
+Akhilesh Kumar 
+Tekshapers Inc
+(W): 2488467372 
+Email: akhilesh@tekshapers.com
+9/12/25, 12:05 PM - Raj Marketing: 🚀 Hiring: Data Engineer – Databricks, Python, SQL
+ 📍 Location: Scottsdale, AZ (100% Remote – Must reside in AZ)
+
+ 🔹 Contract | High Priority
+We’re seeking a Data Engineer with strong expertise in Databricks, Python, and SQL to design & build scalable ETL/ELT pipelines and real-time streaming solutions. You’ll work with cloud platforms (GCP/AWS/Azure), Spark, Kafka, Airflow, Docker, Kubernetes, and Snowflake to deliver enterprise-grade data solutions.
+✅ 5+ years in Data Engineering
+ ✅ Strong in Python, SQL, Databricks
+ ✅ Cloud experience (GCP, AWS, or Azure)
+ ✅ Hands-on with Spark, Kafka, Airflow
+ ✅ Data Warehousing (Snowflake, Redshift, etc.)
+📩 DM me or share profiles at mahesh@iprogramit.net
+9/12/25, 4:13 PM - Raj Marketing: nikhil.s@hirekeyz.com Azure Data Engineer with Big Data
+Hirekeyz
+9/12/25, 4:13 PM - Raj Marketing: subash.k@securekloud.com GEN AI Architect.
+SecureKloud Technologies Inc
+9/12/25, 4:13 PM - Raj Marketing: I am looking for a candidate who can fill the position of an hashtag#AWS_Data_Engineer with hashtag#Privacera experience with one of my clients.
+ 
+Title: AWS Data Engineer
+Location: Mountain View, CA
+Duration: Long term contract
+
+Must Have:
+hashtag#AWS hashtag#Data_Engineer - hashtag#Privacera, hashtag#Databrick
+
+Job Description:
+The team will be working in one of the following areas:
+Multi-cloud data exploration
+Terraform infrastructure-as-code for managing AWS infrastructure and deep integration between enterprise tools (hashtag#Starburst, hashtag#Privacera, and hashtag#Databricks) and client services (hashtag#LDAP, data decryption)
+Testing user flows for data analysis, processing, and visualization with hashtag#Python hashtag#Spark notebooks and hashtag#SQL running on distributed compute to join data between AWS hashtag#S3 and hashtag#GCP hashtag#BigQuery
+Developing data pipelines in Python Spark or SQL to push structured enterprise tool telemetry to our data lake Fine-grained access control for data exploration
+Terraform infrastructure-as-code for managing AWS infrastructure and deep integration between enterprise tools (Databricks and Privacera)
+Evaluating Databricks capabilities to sync Hive, Glue, and Unity Catalogs
+Evaluating Privacera capabilities or building new capabilities (AWS Lambda with Python) to sync client access policies with Unity Catalog
+Testing user flows for data analysis, processing, and visualization with Python Spark notebooks on distributed compute or Databricks’ serverless SQL runtime
+
+Responsibilities
+Develop and implement operational capabilities, tools, and processes that enable highly available, scalable, and reliable customer experiences
+Resolve defects/bugs during QA testing, pre-production, production, and post-release patches
+Work cross-functionally with various Intuit teams including: product management, analysts, data scientists, and data infrastructure
+Work with external enterprise support engineers from Databricks, Starburst, and
+Privacera to resolve integration questions and issues
+Experience with Agile Development, SCRUM, or Extreme Programming methodologies.
+
+churchill@tanishasystems.com
+9/12/25, 4:13 PM - Raj Marketing: Senior Data Engineer
+Location: Wilmington, DE (Onsite)
+Duration: 6 months of Contract
+
+Need Delaware Candidates Only with Local DL - HIGHLY REQUIRED
+H1B & H4EAD Only !! PP number Required
+YOE:10 Years and above
+
+Must Have Skills:
+Extensive hands-on experience with PySpark and ETL Streaming Pipelines.
+Experience with AWS services such as SQS, Lambda, S3, and RDS.
+Advanced proficiency in one or more programming languages, such as Python.
+
+Share to kavya@kosma-tech.com
+9/12/25, 4:13 PM - Raj Marketing: rishabhk1@vbeyond.com
+
+
+
+Hi,
+
+Hope you are doing well !!
+
+This is Rishabh from VBeyond Corporation. I am trying to reach out you for below job opportunity. Please check below JD and let me know if you are interested in below role.
+
+If you are interested , kindly share your resume ASAP & let me know your work authorization to move forward.
+
+ 
+
+JD below -
+
+Sr. Data Engineer (Need locals to MA,CT, NY, NJ, PA, CT)
+Boston, MA (onsite)
+Contract
+Job Description: as receiv
+9/12/25, 4:13 PM - Raj Marketing: ken@heliogic.com
+
+
+
+Hi ,
+
+Hope you're doing well
+
+Please review the job details below and let me know if you'd be interested in moving forward
+
+ 
+
+Position: Sr Data Engineer
+
+Location: West Chester - PA  (Onsite)  ken@heliogic.com
+
+
+
+Hi ,
+
+Hope you're doing well
+
+Please review the job details below and let me know if you'd be interested in moving forward
+
+ 
+
+Position: Sr Data Engineer
+
+Location: West Chester - PA  (Onsite)
+9/12/25, 4:13 PM - Raj Marketing: We are hiring for our C2C below requirement.
+
+Title: Lead GCP Data Engineer 
+Location: Dallas, TX (Day 1 Onsite) - Local to Texas Only
+
+CPT and H1-Transfer VISA's are not accepted.
+
+Passport Number is Mandatory
+
+Interested candidates please share your resume at Jaimin@gracehire.com or share this with your network who might be interested.
+
+Job Description:
+
+Total experience preferred - 10-15 yrs.
+Very strong GCP, GBQ, SQL, Python skills.
+Candidates should be hands on and should have experience in building Frameworks - starting a migration project from scratch.
+Genuine certified GCP engineers.
+9/12/25, 4:13 PM - Raj Marketing: ML Ops Engineer(Hybrid at CA)(No GC)
+anthony@cognitivedataint.com
+9/12/25, 4:14 PM - Raj Marketing: Sr. Data Engineer (Need locals to MA,CT, NY, NJ, PA, CT)
+rishabhk1@vbeyond.com
+9/12/25, 4:14 PM - Raj Marketing: Please find the below JD and share me resume with murali.k@kingstont.com
+
+Job Title: Sr. Data Analyst
+Location: Dallas, TX
+
+ 
+Job Description:
+Responsibilities
+•Gather requirements and analysis for new development, enhancements, and defects
+•Data Validation and QA
+•Transformation Documents
+•Test Case Creation
+ 
+Required Skills
+•Data Warehousing experience
+Source to target transformation documents
+ETL/ELT analysis
+Understanding of types of data stores/data warehouse components
+•SDLC experience - Agile Software Development
+•Expert communication
+•Advanced SQL skills - mandatory
+DDL vs DML
+Understanding of data normalization
+Multiple table joins
+Subqueries and nested SQL statements
+ 
+•Analyzing business needs and decomposing them into tasks based on User Story Acceptance Criteria
+•Test Case creation
+Writing manual test cases that trace requirements to implementation
+9/12/25, 4:14 PM - Raj Marketing: Urgent Need -Sr Prompt Engineer - Irving TX(ONSITE)
+shanu.f@parmesoft.com
+9/12/25, 4:14 PM - Raj Marketing: AI-ML Engineer :: Minneapolis, MN(ONSITE) :: Need AI-ML Candidates
+mohammed.ghouse@panzersolutions.com
+9/12/25, 4:14 PM - Raj Marketing: naveen.kumar@tekgence.com
+
+
+
+Hi,
+
+We have a Job opening for the below role
+
+ 
+
+Role: Gen AI Engineer
+
+Location: Sunnyvale, CA (Locals)
+
+Duration: Contract
+
+Visa: Only H1B with Passport Number
+9/12/25, 4:14 PM - Raj Marketing: Hello Aspirants,
+Onsite : Contract : Data Engineer (with Data Architecture Experience) at Arlington VA (Onsite – Local candidates only) Exp : 12+ Years 
+Note : Please share Local Candidates (Only H1B Visa)
+We are looking for a highly skilled Data Engineer with strong Data Architecture experience to join our growing data team. The ideal candidate will play a dual role—designing scalable data architectures and also implementing robust data pipelines using Snowflake, ETL frameworks, and SQL. 
+This position is critical in building a modern data infrastructure that enables data-driven decision-making across the organization.
+
+Please inbox me at alan@pcstalent.com
+9/12/25, 4:14 PM - Raj Marketing: Role:-AI Engineer
+Location: Tampa, FL- 2/3 days per week Hybrid Model
+JD:
+Bachelor's or master's degree in computer science, IT Engineering, or related fields.
+•           Overall 5-8+ years and Minimum of 2+ years of experience in delivering AI-powered products, with at least 2 years of dedicated Product Management experience.
+•           At least 1 years of experience with GPT/LLM model development, including pre-processing, feature selection, and hyper-parameter tuning
+•           Experience working on Agentic AI solutioning, Develop and train GPT/LLM models to generate natural language text for various applications such as chatbots, question-answering systems, and recommendation engines.
+•           Hands on Experience in Graph RAG and agentic AI, Raking strategy and RHLS Framework
+•           Collaborate with cross-functional teams to define product requirements and develop use cases for GPT/LLM models.
+•           Data engineering experience with Proficient in using Hadoop, Apace Spark,and understanding of ETL
+•           Mandatory experience in pyspark and python programming language
+ 
+ 
+ 
+•           Conduct data analysis, pre-processing, feature engineering and model selection to create accurate models in a timely and efficient manner.
+•           Continuously monitor the accuracy and performance of the models, and iterate to improve the model's performance based on feedback.
+•           Strong analytical, strategic thinking, leadership, problem-solving, and project management skills.
+•           Exceptional attention to detail, combined with the ability to think innovatively and address challenges at both macro and micro levels.
+•           Defining the vision for the Data / AI use with senior leaders for the medium and long term. Share, update and align the vision of the use cases with senior stakeholders to act as the clear guide path for adoption and growth
+
+
+
+Please Share Resume to Prasad.m@argyllinfotech.com
+9/12/25, 4:14 PM - Raj Marketing: joe@visitsolutions.net
+
+
+
+Hi,
+
+ 
+
+Need AI/ML Engineer with Bedrock Exp and observability tools (Splunk, Honeycomb, CloudWatch)-Onsite-OPT’S Accepted-Rate:$50 Per hr C2C All Inclusive
+Location: Role may sit in Charlotte or Malvern.
+9/12/25, 4:14 PM - Raj Marketing: GenAI Application Engineer
+lokesh.dara@atvsllc.com
+9/12/25, 4:14 PM - Raj Marketing: Note: Send resumes to Venki@nam-it.com for quick submittals.
+
+ 
+
+Position: AIML Architect and AIML Senior Architect
+
+Location: Hartford, CT-Onsite
+
+Duration: 12 Months Contract
+9/12/25, 4:14 PM - Raj Marketing: OpenAI Prompt Engineer !! Remote - will work CST !! Visa: Any
+jitendra.s@tekpyramids.com
+9/12/25, 4:14 PM - Raj Marketing: Kindly send your resumes to: Venu@astuteinc.us
+
+Now Hiring: Lead Data Engineer
+Location: Jersey City, NJ / Bedford, MA (Hybrid – 3 days onsite/week)
+Experience: 12+ Years
+
+We are seeking a highly experienced Lead Data Engineer to drive complex data solutions using Snowflake, AWS (Glue, EMR, S3), Python, SQL, and Spark. This role involves providing technical leadership, designing pipelines, integrating data, and optimizing performance across large-scale data systems.
+
+Key Skills:
+
+Snowflake (hands-on & architectural)
+
+Python, PySpark, SQL, Big Data
+
+AWS (Glue, EMR, S3, RDS)
+
+ETL, CDC, RBAC, CI/CD, Data Quality & Security
+
+Apache Iceberg (nice to have)
+
+Team leadership, stakeholder management
+
+Technical Recruiter
+Name: Venu Reddy
+Mail ID: Venu@astuteinc.us|| Jaya@astuteinc.us
+9/12/25, 4:14 PM - Raj Marketing: Role:Data Engineer (Face to face interview must)
+Location: WestChester - PA (Locals Only)
+Contract type: W2/C2C
+ *** Telecom Domain must***
+Contact:jay@nascenttechnologiesinc.com
+9/12/25, 4:14 PM - Raj Marketing: Position: AWS Data Engineer with java experience 
+Location: San Diego, CA Onsite
+Type: C2C
+Visa: H1B 
+Mandatory Skills:
+hashtag#Java hashtag#Microservices hashtag#AWS hashtag#Glue hashtag#Kafka hashtag#Kinesis hashtag#Lambda hashtag#SpringBoot hashtag#AWSEngineer hashtag#AWSdataEngineer hashtag#H1B hashtag#USAJobs hashtag#C2C hashtag#Bench hashtag#sales hashtag#benchsales hashtag#AmericanJobs hashtag#JobHunt hashtag#Recruitment hashtag#JobListing hashtag#CareerGrowth hashtag#JobSeekers hashtag#JobVacancy hashtag#WorkWithUs hashtag#Recruitment hashtag#CorpToCorp hashtag#Staffing hashtag#ITStaffing hashtag#RecruitingPartner hashtag#JobOpportunities hashtag#Hiring hashtag#Recruiter hashtag#HR hashtag#salesrecruiter hashtag#Java
+Ashok Babu
+Immediately interview
+Please share the resume
+ashok@livemindz.com
+9/12/25, 4:14 PM - Raj Marketing: Job Title:Azure Data Engineer 
+Work Location: WeehawkenNJ
+
+Job Details:
+Must Have Skills
+Azure Databricks, Data Modelling
+Python, Pyspark
+PLSQL, UNIX shell or perl scripting
+
+Nice to have skills
+Prior Financial banking IT experience (Knowledge of the products)
+MS SSISSSAS
+
+Detailed Job Description
+Azure Data Engineer Data Modelling OLTPOLAPFinancing Business KnowledgeData Engineering BackgroundMust have worked on at least 23 data modelling project from scratchhandson skill on Pysparkpython, Azure Databricks, Data Warehouse and some exposure to financing domain.Must HaveDatabricksData Modelling Data engineeringPythonPysparkPLSQLOracle or equivalent databaseUnix shellperl scriptingJava OO Concepts or any other equivalent language.Nice to have Prior Financial banking IT experience Kn
+
+Need local People Only
+
+NEED ONLY H1B,H4EAD,L2S,E3 CANDIDATES ONLY
+
+SEND YOUR RESUME'S TO michael@ampstek.com
+9/12/25, 4:14 PM - Raj Marketing: #Hello hashtag#c2c hashtag#hiring #
+Hiring Now – AWS Data Engineer 
+Location: Arlington, VA (100% Onsite)
+Preference: Only local or nearby state candidates
+Tech Stack: Python | SQL | AWS Services
+Interview Process:
+L2 Round – Virtual
+Customer Round – Face-to-Face (Mandatory)
+
+Must-Have Skills:
+Python (ETL scripting, data pipelines)
+SQL (complex queries, performance tuning)
+AWS (Glue, Lambda, Redshift, S3, Step Functions, etc.)
+
+Please share resume to dsaikrishna@sageitinc.net
+9/12/25, 4:14 PM - Raj Marketing: If interested, Please share resume at sharvari.ingale@nityo.com
+Title: Data Engineer 
+Location: Eden Prairie, MN (Onsite)
+Skills:
+Strong in Python
+Experience with data engineering – Tools ADF, Databricks, Spark, Azure function, python data libraries ( numpy, pandas etc)
+Proficient in developing RESTful and SOAP web services
+9/12/25, 4:14 PM - Raj Marketing: We are looking for Data Engineer @ 
+Arlington, VA. Need strong experience with Snowflake, AWS, SQL, Ab-Initio, Data Architecture, ETL/ELT, Cloud Integration, Data Quality and Performance Optimization. This would be an onsite role at Arlington, VA.
+
+Contract : C2C 
+
+Please share resume : raju@i-fuisoninc.com
+
+Below is the description for reference. 
+
+Summary:
+Experienced Data Engineer with 8+ years of hands-on expertise in designing and scaling enterprise-grade data solutions. Proven track record in building robust ETL pipelines, architecting cloud-native data platforms, and driving performance across large-scale systems. Adept at translating business needs into technical solutions, mentoring teams, and optimizing data workflows for analytics and operational excellence.
+
+Key Responsibilities:
+•    ETL/ELT Development: Architect and maintain high-performance data pipelines using Ab Initio, handling complex transformations and large data volumes.
+•    Cloud Data Engineering: Build and optimize data platforms on AWS, leveraging services like S3, Lambda, Glue, and IAM for secure, scalable workflows.
+•    Snowflake Expertise: Design efficient schemas, implement clustering strategies, and tune performance for analytics workloads in Snowflake.
+•    Advanced SQL: Develop complex queries, stored procedures, and data validation logic to support reporting, analytics, and downstream systems.
+•    Data Modeling & Governance: Lead efforts in dimensional modeling, metadata management, and data lineage to ensure consistency and compliance.
+•    Performance & Quality: Conduct tuning across ETL jobs and cloud components; implement data quality frameworks to ensure reliability.
+•    Cross-Functional Collaboration: Partner with analysts, data scientists, and business stakeholders to deliver scalable, value-driven solutions.
+•    Mentorship & Leadership: Guide junior engineers, enforce best practices, and contribute to architectural decisions and roadmap planning.
+•    Innovation & Automation: Evaluate new tools, drive automation initiatives, and continuously improve pipeline efficiency and deployment velocity.
+•    Leverage industry best practices and methods.
+•    Define documentation to support the implementation of best practices.
+•    Good communication and stakeholders management.
+9/12/25, 4:14 PM - Raj Marketing: 4.hashtag#DataScientist with Python,ML,NLP :: Mountain View CA (Day 1 Onsite)
+
+Please share updated resumes to vineeth.p@nityainc.com
+9/12/25, 4:14 PM - Raj Marketing: Role – Data Analyst
+Location: 100% Remote
+
+Domain: Property & Casualty (P&C) Insurance Mandatory
+ 
+ 
+Job Description:
+5+ years of hands-on experience in data analysis, data mapping, and data transformation within enterprise data environments.
+Strong proficiency in SQL, including analytical functions, query optimization, and performance tuning.
+Experience in Snowflake.
+Proven experience developing source-to-target mapping (STTM) documents and understanding ETL/data flow processes.
+In-depth knowledge of the Property & Casualty Insurance domain, 
+
+
+
+
+Thanks & Regards
+ 
+Komilka Kumari
+US IT Recruiter
+komlika@signinsol.com
+9/12/25, 4:14 PM - Raj Marketing: AI Architect
+Remote
+
+Proven experience in developing and implementing AI/ML strategies and managing large-scale AI programs.
+
+Share only relevant profiles !
+Please share resume to amit.k@veridiants.com
+9/12/25, 4:14 PM - Raj Marketing: Data Analyst (Direct Client Requirment)
+ Location: Smithfield Rhode Island or Westlake,Texas
+Experience Level: 12 to 13
+MUST HAVE: SQL, Python, Alteryx, mix of data analyst and systems analyst.
+At:himanshu.s@eateam.com
+9/12/25, 4:14 PM - Raj Marketing: Good Morning Folks,
+I hope you are doing great.
+
+Please share Resume to mazhar.shaik@datacapitalinc.com
+
+Role: AI ML Engineer
+Location: Bentonville, AR 
+Need Local candidates
+
+Responsibilities
+•Architect and develop a chatbot AI Agent for merchant sales analysis using natural language queries.
+•Optimize LLM interactions through advanced prompt engineering and workflow design (LangChain, LangGraph, FastMCP).
+•Integrate MCP tools for dynamic, secure access to Sam’s Club sales data.
+•Fine-tune and evaluate LLMs for merchant-specific queries focusing on accuracy and reliability.
+•Develop microservices and APIs using FastAPI to support chatbot and data pipelines.
+•Deploy and manage solutions with Docker and Kubernetes for scalability and performance.
+•Collaborate with product, data, and business teams to ensure solutions fit merchant needs.
+
+Skills
+•Proficiency in LLMs, chatbots, and prompt engineering techniques.
+•Experience with LangChain, LangGraph, FastMCP, and MCP protocols.
+•Strong Python programming skills for AI/ML and backend development.
+•Expertise in testing and validating agent workflows for accuracy, bias, and reliability.
+•FastAPI experience for building APIs and microservices.
+•Proven skills in Docker and Kubernetes for deployment and orchestration.
+•Excellent problem-solving and communication abilities, comfortable in fast-paced, cross-functional environments.
+9/12/25, 4:14 PM - Raj Marketing: Title: Azure Data Engineer
+Location: Weehawken, NJ 07086 ( Onsite )// local only
+Type: Contract 
+
+Email: abhinash.mishra@tekishub.com
+9/12/25, 4:14 PM - Raj Marketing: 🚀 Hiring: Senior Data Engineer 🚀
+📍 Location: Remote
+ ⏳ Contract: Long-Term
+We are looking for an experienced Data Engineer to lead and deliver robust end-to-end integration and data solutions. This role requires strong leadership, deep technical expertise, and hands-on experience with modern cloud and data platforms.
+🔑 Key Responsibilities:
+Lead research & implementation of large-scale projects (data models, maps, workflows)
+Act as SME for data usage, design, and meaning
+Translate technical requirements into scalable, code-driven solutions
+Build and optimize ETL/ELT pipelines across diverse systems
+Design and implement data models (star schemas, 3NF, data vault, slowly changing dimensions)
+Deliver integration solutions using test-driven development & best practices
+Collaborate on prioritization, execution, and knowledge sharing
+🎯 Required Skills:
+Data Warehousing expertise with Kimball & Inmon techniques
+Advanced SQL (DDL, DML, ACID, 3NF, performance tuning, security)
+Snowflake (senior-level)
+Azure Cloud technologies
+JavaScript (senior-level)
+NoSQL / non-relational data store experience
+Strong data modeling skills (SCD, star schemas, data vault)
+Understanding of CAP theorem
+Strong problem-solving & leadership skills
+Self-starter with excellent communication
+✨ Why This Role?
+Long-term stability in a leadership capacity
+100% remote flexibility
+Opportunity to design and implement modern cloud data platforms
+📩 Interested candidates, please DM me or share your resume at 
+imran@aetalentsgroup.com
+9/12/25, 4:14 PM - Raj Marketing: Hello Professionals
+We are looking for AI/ Prompt Engineer
+Title: AI/ Prompt Engineer
+Location- Atlanta, GA / Dallas, TX (onsite)
+Duration: Contract
+Note: Walk in drive on Thursday (Sep 18). Do not share generic AI/ML profiles. This role is focused on prompt engineering
+
+Feel free to reach me at usa.ratnesh@gmail.com
+9/12/25, 4:14 PM - Raj Marketing: Job Title: Data Scientist – Healthcare/NLP & A/B Testing
+Location: Remote
+Duration: Contract 
+
+Key Responsibilities:
+-Design and implement ML and NLP models to solve business problems in the pharmacy/healthcare space
+-Conduct and analyze A/B tests and other experimentation techniques to evaluate model and feature effectiveness
+-Analyze large-scale structured and unstructured data to derive actionable insights
+-Work closely with product, engineering, and clinical teams to define data-driven strategies
+-Develop and maintain scalable data pipelines and model deployment workflows on cloud platforms
+-Continuously monitor and improve model accuracy and performance in production environments
+-Document findings, methodologies, and present results to both technical and non-technical stakeholders
+
+Required Qualifications:
+-Master’s degree in Computer Science, Data Science, or related field
+-3–5+ years of hands-on data science experience, with a focus on healthcare/pharmacy data
+-Strong programming skills in Python and SQL
+-Proficiency with NLP libraries and frameworks (e.g., spaCy, Hugging Face, NLTK, BERT)
+-Proven experience in designing and analyzing A/B tests, including statistical significance testing
+-Experience with cloud platforms like GCP, AWS, or Azure for model deployment
+-Solid understanding of statistical modeling, machine learning algorithms, and data visualization tools
+
+Preferred Qualifications:
+-Experience working with electronic health records (EHR), pharmacy claims, or patient engagement data
+-Familiarity with HIPAA compliance and healthcare data privacy standards.
+-Experience in collaborative, agile environments and cross-functional projects
+
+If this sounds like the right fit for you, we’d love to connect! Please send your resume or reach out to us at 
+swapnil_v@bayrecruit.com
+9/12/25, 4:14 PM - Raj Marketing: Senior Azure Data Engineer
+Location : Remote 
+Only hashtag#H1B's 
+
+Job Summary
+We are looking for an experienced Senior hashtag#Azure hashtag#Data hashtag#Engineer to join our growing data engineering team. The ideal candidate will have strong expertise in hashtag#designing and hashtag#implementing data solutions on hashtag#Microsoft Azure, with hands-on experience in hashtag#T-SQL, hashtag#Spark, hashtag#stored procedures, hashtag#Medallion architecture, and hashtag#Azure hashtag#Fabric hashtag#Lakehouse. This role will play a key part in building scalable and high-performing data pipelines that enable analytics and business insights.
+
+ubandaru@blykengineering.com
+9/12/25, 4:14 PM - Raj Marketing: Need 15+ exp
+
+Thanks & Regards
+Shiva 
+
+Technical Recruiter
+
+Email- skumar@crincit.com
+
+Contact: 732-721-8002* 133
+
+LinkedIn: (1) Shiva Naidu | LinkedIn
+
+https://crincit.com/
+
+https://www.linkedin.com/company/comprehensive-resources/
+www.crincit.com
+9/12/25, 4:14 PM - Raj Marketing: Open for C2C : Visa: GC/USC/H4 EAD/ OPT 
+
+On-Site: Data Scientist _ Lake County, IL.
+
+Please share resume at E-mail: arun@shinebasktechnologies.com 
+
+
+On-Site: Data Scientist _ Lake County, IL 
+Location: US-IL-Lake County (J41, 1615 Lakeside Drive)
+Duration: 12 Months+
+Rate: $50/hr. on C2C All Inc. 
+
+Proficiency in SQL and Python programming. R programming is a plus
+Ability to work with big data and practiced in exploratory data analysis
+Strong experience as a data engineer
+Knowledge of statistical methods, machine learning, natural language processing
+Good communicator. Good presentation skills
+9/12/25, 4:14 PM - Raj Marketing: We have an urgent requirement on C2C/W2/1099
+
+1. Role: Azure Data Engineer with ETL/ELT tools like ADF, Informatica , Talend
+Exp: 12+ Years ("PP Num is Mandatory")
+Location: Fremont, CA (Only Locals and F2F Interview)
+
+If you have any matched profile, kindly share the resumes to below email
+ mahesh.babu@akshaya-inc.com
+9/12/25, 4:14 PM - Raj Marketing: My client is looking to fill a hashtag#C2C position of Data Analytics and Visualization Specialist at hashtag#Dallas, hashtag#TX (Locals Only).
+
+Client requirements:
+1. Hands-on experience with Tableau dashboard design and development.
+2. Strong expertise in hashtag#geospatial analytics, map creation, and hashtag#GIS concepts.
+3. Proficiency with hashtag#CARTO (spatial SQL, hashtag#data ingestion, map building, location intelligence).
+4. Proficiency in hashtag#SQL for data extraction and spatial hashtag#queries
+5. Strong problem-solving and storytelling ability with data.
+
+Thanks,
+Neelotpala P.
+neelu@snapcodeinc.com
+9/12/25, 4:14 PM - Raj Marketing: Role: Senior Data Engineer
+Location: Remote
+Duration: Longterm
+Must have 12+ years Experience
+Required Qualifications
+Bachelor's or Master's degree in Computer Science, Engineering, or related field.
+5+ years of experience as a data engineer building ETL/ELT data pipelines.
+Experience with data engineering best practices for the full software development life cycle, including coding standards, code reviews, source control management (GIT, continuous integrations, testing, and operations)
+Experience in programming language Python and SQL good to have Java, C#, C++, Go, Ruby, and Rust
+Experience with Agile, DevOps & Automation [of testing, build, deployment, CI/CD, etc.], Airflow
+Experience with Docker, Kubernetes, Shell Scripting
+2+ years of experience with a public cloud (AWS, Microsoft Azure, Google Cloud)
+3+ years experience with distributed data/computing tools (MapReduce, Hadoop, Hive, EMR, Kafka, Spark, Gurobi, or MySQL)
+2+ years experience working on real-time data and streaming applications
+2+ years of experience with NoSQL implementations (DynamoDB, MongoDB, Redis, Elasticache)
+2+ years of data warehousing experience (Redshift, Snowflake, Databricks, etc.)
+2+ years of experience with UNIX/Linux including basic commands and shell scripting
+Experienced with visualization tools like SSRS, Excel, PowerBI, Tableau, Google Looker, Azure Synapse
+Please share resume : venkat@da-sols.com
+9/12/25, 4:14 PM - Raj Marketing: kathy@abacusservice.com Data Scientist
+Abacus Service Corporation
+9/12/25, 4:14 PM - Raj Marketing: Position: GenAI Engineer
+Location: Charlotte, NC (Onsite Role)
+Contract
+
+Mandatory skills: GenAI tools, LLM, RAG, AWS, LangChain
+
+If interested, please share your updated resume at mveluchamy@sageitinc.net
+9/12/25, 4:14 PM - Raj Marketing: shiva.m@talentgroups.com Data Analyst
+Talent Groups
+Santa Clara, CA
+9/12/25, 4:14 PM - Raj Marketing: raghu.m@sunrisesys.com Data Analyst - IT/Data Analyst III
+Sunrise Systems, Inc.
+Bellevue, WA
+9/12/25, 4:14 PM - Raj Marketing: karanbir.singh@rivagoinfotech.com Data Scientist
+Rivago infotech inc
+Mountain View, CA
+Po
+9/12/25, 4:14 PM - Raj Marketing: AIML Senior Platform Support Engineer - onsite day 1 !! Charlotte NC & Irving, Texas (Onsite day 1)- Local candidate only
+
+
+ajay@prideveterans.com
+9/12/25, 4:14 PM - Raj Marketing: james.hatch@talentgroups.com Data Analyst
+Talent Groups
+9/12/25, 4:14 PM - Raj Marketing: Hi Folks,
+Open for C2C and need local only. 
+Please Mention Visa & Location of the consultant while sharing the resume.
+Please share at: mudassir.ali@synkriom.com
+
+Job Location: Sr. Data Scientist/AI-ML Engineer
+Job Location: Westerville, OH (Need local candidates)
+Experience: 10+ Years 
+Rate: $70/hr. 
+ 
+Key Responsibilities:
+•                     Collaborate with stakeholders to understand business objectives and define requirements for anomaly detection.
+•                     Develop, optimize, and maintain computational models for debit transaction anomaly detection using AI/ML techniques.
+•                     Perform data analysis, generate insights, and identify patterns to support decision-making.
+•                     Design and implement statistical models, including standard deviation calculations, variance thresholds, and probabilistic models to enhance anomaly detection accuracy.
+•                     Work with existing models to apply backtracking methodologies and improve anomaly reduction strategies.
+•                     Leverage machine learning algorithms (e.g., classification, clustering, time-series modeling) to predict, detect, and manage anomalies.
+•                     Collaborate with engineers and business teams to integrate models into production systems.
+•                     Conduct performance monitoring, fine-tuning, and validation of ML models to ensure accuracy and reliability.
+•                     Prepare technical documentation, visualizations, and reports to communicate findings effectively to business and technology stakeholders.
+ 
+Required Skills & Qualifications:
+•                     Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, or a related field.
+•                     10+ years of hands-on experience in data science, AI, or ML engineering.
+•                     Strong proficiency in Python, R, or Scala with experience using data science libraries (e.g., NumPy, Pandas, Scikit-learn, PyTorch, TensorFlow).
+•                     Solid understanding of Data Science with a heavy focus on statistical modeling and Machine Learning, hypothesis testing, regression analysis, and variance modeling.
+•                     Experience with anomaly detection techniques — supervised, unsupervised, and hybrid approaches.
+•                     Experience in Generative AI based implementations.
+•                     Expertise in working with large datasets using SQL, Spark, or similar data-processing frameworks.
+•                     Strong problem-solving, analytical thinking, and communication skills.
+•                     Experience in deploying ML models into production environments, MLOps, preferably on AWS
+9/12/25, 4:14 PM - Raj Marketing: manoj.pallavalli@cloudzenix.com Snowflake Lead
+CloudZenix, LLC
+Dallas, TX
+9/12/25, 4:14 PM - Raj Marketing: naveen.bandekar@rivagoinfotech.com AWS Data Engineer
+Rivago infotech inc
+Mountain View, CA
+9/12/25, 4:14 PM - Raj Marketing: mohit.saini@rivagoinfotech.com  AWS Data Engineer
+Rivago infotech inc
+Mountain View, CA
+9/12/25, 4:14 PM - Raj Marketing: johnson@jccorporations.com Data Engineer
+JC CORPORATIONS
+9/12/25, 4:14 PM - Raj Marketing: vyas.s@pforceinc.com Data Engineer
+People Force Consulting Inc
+9/12/25, 4:14 PM - Raj Marketing: anewton@impactcsi.com Data Engineer
+Impact Consulting Solutions
+9/12/25, 4:14 PM - Raj Marketing: gaurav@techgroupamerica.com
+ram@techgroupamerica.com Data Engineer
+Techgroup America Inc.
+9/12/25, 4:14 PM - Raj Marketing: shravan@spiceorb.com Data Engineer and Enterprise Data Support
+Spiceorb
+Jersey City, NJ
+9/12/25, 4:14 PM - Raj Marketing: praveen.malik@elitemaverick.com FullStack Java Developer
+Elite Maverick LLC
+Austin, TX
+9/12/25, 4:14 PM - Raj Marketing: sam@hireteq.com Machine Learning Engineer
+HireTeq
+Los Altos, CA
+9/12/25, 4:14 PM - Raj Marketing: vamsik@ss-tech.us Gen AI SME
+SSTech LLC
+9/12/25, 4:14 PM - Raj Marketing: savyak@ss-tech.us Looking for GenAISME
+SSTech LLC
+9/12/25, 4:14 PM - Raj Marketing: Note: Looking for Only hashtag#Local Consultants Job 
+
+Title: hashtag#AI Engineer
+Location: Sunnyvale, CA (Onsite – 5 days/week)
+Rate: $--
+
+Experience Range: 6–10 years
+
+Job Description:
+Seeking an experienced AI Engineer with a strong applied data science background to design, build, and integrate AI solutions.
+
+Key Requirements:
+Solid Applied Data Science experience (degree coursework, immersive bootcamp, or equivalent applied experience).
+Hands-on experience building and integrating applications with LLMs (Large Language Models).
+Strong knowledge of vector databases, graph databases, or other structured retrieval approaches.
+Ability to explain and apply AI engineering practices, including retrieval techniques, context management, evaluation methods, and MLOps patterns, to other engineers.
+
+ hashtag#AIEngineer hashtag#DataScience hashtag#LLM hashtag#MachineLearning hashtag#MLOps hashtag#VectorDatabases hashtag#GraphDatabases hashtag#ArtificialIntelligence hashtag#SunnyvaleJobs hashtag#OnsiteJobs hashtag#TechJobs hashtag#HiringNow hashtag#C2CJobs hashtag#W2Jobs
+
+
+Subha K
+Sr. Technical Recruiter | Galaxy i Technologies Inc
+Scottsdale, Arizona – 85260
+subharani@galaxyitech.com
+9/12/25, 4:14 PM - Raj Marketing: Data Scientist
+VBEST Software Inc
+Addison, TX sri@vbestsoftware.com
+9/12/25, 4:14 PM - Raj Marketing: nisha@spireinc.com AI/ML Software Engineer
+Spire Systems Inc
+9/12/25, 4:14 PM - Raj Marketing: nitish@fstonetechnologies.com Azure data consultant with expertise in Angular/React and AI/ML in Houston, TX
+9/12/25, 4:14 PM - Raj Marketing: Role: Data engineering Tech lead 
+Duration: 12+ Months Contract C2C/W2
+Location: Bethesda, MD, (Locals Only + F2F)
+Visa: Except OPT
+Experience : 12 Years
+
+JOB Description:
+Well versed with: 
+Kafka, NiFi, Spark, Flink, Databricks, AWS data related tools, ETL/ELT, data warehouse, Java, python, etc
+
+send profiles at teja@tekgalaxysolutions.com
+9/12/25, 4:14 PM - Raj Marketing: 📌 Job Title: Senior Data Engineer
+Location: Chicago, IL (Local Candidates Only) Experience: 8+ Years
+ Contact: fatima.s@sumerutechnologies.com
+
+🧠 About the Role
+We’re seeking a seasoned Data Engineer with deep expertise in Python, AWS, big data ecosystems, and SQL/NoSQL technologies to architect and deliver scalable, real-time data solutions. This role demands hands-on experience with stream-processing frameworks, CI/CD pipelines, and cloud-native tools.
+
+🔧 Responsibilities
+Develop robust data pipelines using Python and PySpark
+Optimize large-scale datasets across EMR, Spark, Kafka/Kinesis
+Design and maintain AWS-based data infrastructure (Lambda, Glue, Athena, IAM, Docker)
+Write complex SQL queries and manage PostgreSQL, Redis, and Elasticsearch
+Implement CI/CD workflows using Git, Terraform, and Agile practices
+Work with stream-processing systems (Storm, Spark-Streaming) and Airflow
+Bonus: Exposure to Graph DBs, OWL, SPARQL
+
+🎓 Qualifications
+Engineering degree (BE/ME/BTech/MTech/BSc/MSc)
+Technical certifications in relevant technologies preferred
+Strong problem-solving and cross-functional collaboration skills
+9/12/25, 4:14 PM - Raj Marketing: 🚀 We’re Hiring: AI Agent Engineer (Backend – Python, AI Agents, LangGraph, MCP)
+📍 Location: Atlanta, GA | Dallas, TX | Seattle, WA (Onsite)
+ 📄 Type: Contract
+We are seeking an experienced Backend/Agent Engineer to join our team, specializing in building and maintaining robust backend systems for AI-driven agent platforms. This role focuses on designing scalable, reliable backend services and integrating advanced AI agents using Python, LangGraph, and MCP (Model Composition/Coordination Platform).
+
+🔑 Key Responsibilities
+✅ Backend Development: Architect, implement, and maintain scalable backend services & APIs (FastAPI, Flask, Django) to power AI agent operations.
+ ✅ AI Agent & MCP Integration: Deploy and orchestrate AI agents, leveraging MCP for multi-model coordination and workflow orchestration.
+ ✅ Agent Workflow Orchestration: Use LangGraph + MCP to design, compose, and manage complex agent workflows and state management.
+ ✅ System Integration: Connect external data sources, APIs, vector databases, and ML models to enhance agent capabilities.
+ ✅ Performance & Reliability: Optimize systems for speed, availability, logging, monitoring, and fault tolerance.
+ ✅ Collaboration: Work closely with frontend, data science, and product teams to deliver scalable solutions.
+ ✅ Security & Compliance: Ensure best practices for security, privacy, and compliance.
+
+🎯 Required Skills & Qualifications
+🔹 Expertise in Python (FastAPI, Flask, Django), REST API design, and database management (SQL/NoSQL).
+ 🔹 Proven experience with AI agents, LLMs, and multi-agent orchestration in production environments.
+ 🔹 Hands-on experience with MCP for managing AI model coordination.
+ 🔹 Familiarity with LangGraph or similar agent workflow orchestration tools.
+ 🔹 Experience with Docker, CI/CD pipelines, and cloud infrastructure (AWS, GCP, Azure).
+ 🔹 Knowledge of vector databases, scalable systems, and data pipelines.
+
+Please Share Profiles on Bishnuu@acestackllc.com
+9/12/25, 4:14 PM - Raj Marketing: Role: Data Analyst Senior
+Location - Multiple Locations
+Duration - 6 months will Extend
+Visa - GC, USC, H1B and EAD (no OPT EAD)
+Industry background: Finance, banking or Insurance
+
+Along with the CV also share LinkedIn profile of the candidate.
+
+Team dynamic:
+Lead technician, developers, analysts (who provide mappings and qualifications on requirements), testers
+
+Roles and Responsibilities:
+Integrating data into Transaction Data Hub
+Supporting existing data flow
+New Dev to bring in additional data sources to Trans Data Hub
+Coding and testing
+
+Technical Skills:
+SQL
+CA7
+Python
+
+Flex Skills:
+Spark
+Hadoop
+
+Share me the profile on nemurigoud@scepter-tech.com
+9/12/25, 4:14 PM - Raj Marketing: #Note: 
+Need 3+ years as a lead with Capital Banking domain (Fixed Income, Trade Processing, Settelments)
+
+hashtag#Role: Lead Data Engineer with Kafka, Snowflake, Python and Capital banking
+hashtag#Location: NYC 3 days/week onsite
+ 
+Responsibilities:
+Trade Processing, Settlement, Reconciliation, and related back/middle-office functions within financial markets (Equities, Fixed Income, Derivatives, FX, etc.).
+Strong understanding of trade lifecycle events, order types, allocation rules, and settlement processes.
+Funding Support, Planning & Analysis, Regulatory reporting & Compliance. Knowledge of regulatory standards (such as Dodd-Frank, EMIR, MiFID II) related to trade reporting and lifecycle management. 
+
+Kindly share the resume to vennela@sapotsystem.com
+9/12/25, 4:14 PM - Raj Marketing: Job Title:- Data Engineer
+Location:-West Chester - PA (Local Candidate only)
+Interview:- 2nd Round F2F
+
+Ex Comcast and Charter Communication And Telecom resume only
+
+Please share me resume on:- abhay.singh@creststaffers.com
+
+Skills:- PENTAHO, Power BI, AWS
+9/12/25, 4:14 PM - Raj Marketing: Immediate requirement of a Junior Data Scientist-Remote (USA), must have experience in Data IKU
+Experience: 4+ Years
+Any visa is fine
+
+Please share the resumes to venkatesh@codeacuity.com
+9/12/25, 4:14 PM - Raj Marketing: We Aorton Inc is hashtag#hiring for Generative AI/ML Engineer. Onsite to Washington, DC (5 Days Onsite) . Candidate should be in D.C. (District of Columbia), Maryland, and Virginia. 
+
+If you or someone you know fits this description and is interested in this opportunity, please reach out at Bhargavg@aorton.com
+9/12/25, 4:14 PM - Raj Marketing: anthony@cognitivedataint.com
+
+
+
+ML Ops Engineer 
+📍 Location: South San Francisco, CA (Hybrid – 3 days onsite)
+📝 Type: Contract | Any Visa
+9/12/25, 4:14 PM - Raj Marketing: aravind@visitsolutions.net
+
+
+
+Title:  AI/ML Engineer
+Location: Role may sit in Charlotte NC or Malvern PA
+
+Duration : Long term
+9/12/25, 4:14 PM - Raj Marketing: Please find below JD if any one interested please share resumes to my email id : gopal@coretek.io
+
+Title: Sr. Data Scientist / AI-ML Engineer
+Location: Westerville, OH (preferably local candidates) 
+
+Required Skills & Qualifications:
+•           Bachelor’s or Master’s degree in Computer Science, Data Science, Statistics, Mathematics, or a related field.
+•           12+ years of hands-on experience in data science, AI, or ML engineering.
+•           Strong proficiency in Python, R, or Scala with experience using data science libraries (e.g., NumPy, Pandas, Scikit-learn, PyTorch, TensorFlow).
+9/12/25, 4:14 PM - Raj Marketing: Role: Azure AI Engineer
+
+Location - Alpharetta, Georgia (2-3 days in the office or upon request)
+PP Number Mandatory
+ 
+Skills Must Have
+
+Bachelor's or master's degree in computer science, Engineering, or a related field.
+Proven experience as an Azure AI Engineer or similar role.
+Hands-on experience with Azure AI services, including Azure AI Document Intelligence, Azure AI Vision, Azure AI Language, Azure AI Translator, and Azure OpenAI Service.
+Strong programming skills in languages such as Python, C#, or Java.
+Experience with machine learning frameworks and libraries.
+Knowledge of cloud computing and Azure infrastructure.
+Excellent problem-solving and analytical skills.
+Strong communication and collaboration abilities.
+Preferred Qualifications:
+Azure certifications (e.g., Azure AI Engineer Associate, Azure Solutions Architect).
+Experience with DevOps practices and tools.
+Familiarity with data engineering and data science concepts.
+Knowledge of natural language processing (NLP) and computer vision techniques.
+Nice to Have
+The ideal candidate will be a visionary thinker with a passion for leveraging technology to transform healthcare delivery. They should have excellent communication skills to collaborate with diverse stakeholders and the ability to translate complex technical concepts into actionable solutions for healthcare providers.
+
+
+Best Regards & Wishing
+Uma Kalluru
+Technical Recruiter
+uma.k@sevenhillsgrouptech.com
+9/12/25, 4:14 PM - Raj Marketing: Client is hiring for The role Contract :Sr MLop Engineer @ San Leandro (Bay area)- Hybrid , If you are interested, then please share your resume to Sarvesh@resource-logistics.com. If you know someone who might be a good fit , please share resume.
+
+Role : Sr MLop Engineer
+Location: San Leandro (Bay area)- Hybrid
+Hire Type: Contract 
+
+Note : Please share the profile with Banking Domain Experience. 
+
+ML Ops Engineer to drive the full lifecycle of machine learning solutions—from data exploration and model development to scalable deployment and monitoring. This role bridges the gap between data science model development and production-grade ML Ops Engineering.
+ 
+Key Responsibilities
+Develop predictive models using structured/unstructured data across 10+ business lines, driving fraud reduction, operational efficiency, and customer insights.
+Leverage AutoML tools (e.g., Vertex AI AutoML, H2O Driverless AI) for low-code/no-code model development, documentation automation, and rapid deployment
+Develop and maintain ML pipelines using tools like MLflow, Kubeflow, or Vertex AI. 
+Automate model training, testing, deployment, and monitoring in cloud environments (e.g., GCP, AWS, Azure).
+Implement CI/CD workflows for model lifecycle management, including versioning, monitoring, and retraining.
+Monitor model performance using observability tools and ensure compliance with model governance frameworks (MRM, documentation, explainability)
+Collaborate with engineering teams to provision containerized environments and support model scoring via low-latency APIs
+Qualifications
+Strong proficiency in Python, SQL, and ML libraries (e.g., scikit-learn, XGBoost, TensorFlow, PyTorch).
+Experience with cloud platforms and containerization (Docker, Kubernetes).
+Familiarity with data engineering tools (e.g., Airflow, Spark) and ML Ops frameworks.
+Solid understanding of software engineering principles and DevOps practices.
+Ability to communicate complex technical concepts to non-technical stakeholders.
+ 
+Cell: (732) 743-9554
+Email: sarvesh@resource-logistics.com
+9/12/25, 4:14 PM - Raj Marketing: Role:Sr. Azure Data Engineer
+Location:Cincinnati, OH Need local candidates
+Duration: 12 months
+Rate: $55hr On C2C
+Note: No H1B's
+
+Position Overview
+We are looking for a highly skilled, hands-on Senior Data Engineer to join our Data & Analytics team.
+In this role, you will play a key part in building and scaling Krogers behavioral and Ecommerce data platform, enabling trusted analytics and making AI-ready data available across the organization.
+You will be responsible for designing and implementing robust, scalable data pipelines, modeling complex, high-volume datasets, and delivering high-quality, well-structured data products to power business insights and future AI capabilities.
+This is a delivery-focused engineering position demanding deep technical expertise in Azure, Databricks, and Synapse, combined with experience managing large-scale behavioral data in enterprise environments.
+
+Required Qualifications
+5+ years of experience in data engineering or similar roles, with hands-on delivery of cloud-based data solutions.
+Preferred Engineering certifications: Microsoft Certified: Azure Data Engineer Associate and Databricks: Databricks Certified Data Engineer Professional
+Strong expertise in Databricks and Azure Synapse, with practical experience in Spark-based data processing.
+Proficient in modern data architectures (Lakehouse, ELT/ETL pipelines, real-time data processing).
+Advanced SQL skills for data transformation and performance optimization.
+Proven ability to model and manage large-scale, complex behavioral and Ecommerce datasets.
+Expert in BI and best practices for data enablement and self-service analytics.
+Hands-on experience with Unity Catalog and data cataloging tools (e.g., Alation) for governance and metadata management.
+Working knowledge of behavioral analytics platforms (Adobe Analytics, Adobe Customer Journey Analytics).
+Strong collaboration and communication skills
+Experience operating in agile delivery environments, balancing speed, scalability, and solution quality.
+
+Key Responsibilities:
+
+Design, build, and maintain robust, scalable ELT/ETL pipelines and data transformations using Databricks, Spark, and Synapse.
+Model high-volume, complex event-level datasets (digital behavior, Ecommerce transactions, marketing interactions) to support dashboards, experimentation, ML models, and marketing activation.
+Enforce data governance, discoverability, and stewardship using Unity Catalog and Alation, ensuring compliance and lineage tracking.
+Validate and reconcile data pipelines against established behavioral datasets such as Adobe Customer Journey Analytics (CJA) and Adobe Analytics.
+Partner with data architects, analysts, data scientists, and marketing teams to deliver trusted, reusable, and well-structured datasets that power BI dashboards and decision-making.
+Mature the data ingestion, processing, orchestration, and curation capabilities leveraging Delta Lake optimization, 
+share profiles at recruit@rpconsultingindia.in.net
+9/12/25, 4:14 PM - Raj Marketing: Role: AWS Data Engineer with Java exp
+Location: San Diego, CA
+Visa: H1B Only
+ 
+Mandatory Skills:
+Java expertise, Microservices, AWS, Glue, Kafka, Kinesis, Lambda, Spring Boot
+
+Lead and manage a team of engineers and Sr engineers by providing guidance, mentorship, and fostering a collaborative work environment.
+Define and communicate the engineering team’s vision, mission, and goals.
+Stay abreast of emerging technologies and industry trends, assessing their potential impact on the organization.
+Collaborate with client stakeholders to understand project requirements and ensure the successful design, development and execution of the product\project\deliverables
+
+MUST Have:
+o       Possess excellent written and verbal communication skills.
+Hands-on with Core Java/ J2EE (Spring, Hibernate, MVC)
+Experience working on Microservices.
+Good experience on AWS Cloud, MSK, Kinesis, Lamda
+Good hands-on experience on AWS Glue using Apache Spark, Amazon EMR
+Good experience on container orchestration system like Kubernetes, ECS
+Good working knowledge in SPRING Framework & Spring Boot
+Good experience in Kafka and other messaging systems like RabbitMQ
+Hands on with Rest based web services
+Hands on with SQL queries and MySQL experience – any one RDBMS
+Testing experience in JUnit/Spock/Groovy – any one
+Design Patterns, Design Principles
+Experience in GIT & Maven
+Experience in writing design document and good experience on UML.
+Handling experience in AWS in data engineering project
+
+Good to Have:
+o       Test Automation
+Experience of working in Agile environment
+Experience of Code Quality Tools like Sonar, Check style, Find bug
+Experience of working on DevOps and related toolsets
+Experience in client facing role
+
+Mandatory Skills: Cloud Engineering AWS.
+
+* Anyone interested please share your updated resume to ramcharanm@livemindz.com
+9/12/25, 4:14 PM - Raj Marketing: Hiring hashtag#LLM hashtag#AIEngineer
+Note: Face to face interview
+
+ Role: AI/LLM/Prompt Context Engineer – Full stack Python (AI Agents, LangGraph)
+ Location: (Atlanta, GA) Or (Dallas, TX) Or (Seattle, WA)
+ 
+Skills: Python, Lang Graph, cloud platforms
+
+ Please share related and updated CV to bellow mentioned Email
+ Naidu.kovagapu@kodeva.com
+9/12/25, 4:14 PM - Raj Marketing: HI
+Dear Bench Sales Recruiters,
+Hope you are doing great!!
+I am updating my vendor list for my daily C2C requirements. Kindly mention your email id in the comment box so I can add you to my distribution list and send you the requirements on a regular basis. you can send your hotlist on akshay@magicforce.us
+
+Job Title:-AWS Data Engineer with DICOM exp
+Location: San Francisco, CA 
+Duration: 12+ months
+Start Date: ASAP
+Experience : 12+
+Required Skill's: DICOM , AWS, Python
+9/12/25, 4:14 PM - Raj Marketing: Role: Sr Data Analyst
+Job location – Mclean VA
+Ex: 10+ years
+ONLY PRIOR CAPITAL ONE CONTRACTORS
+On C2C
+Need Sr data analyst with Project management experience(40% DA & 60% PM)
+Some project management skills (set up meetings, create agenda, take notes, follow up, report status)
+Communication up to Sr Director level frequently
+Core DA Skills
+Python – google slides/sheets and docs – she needs someone to be able to follow and execute the code and make modifications
+SQL - Snowflake
+AWS (S3)
+Databricks
+Tableau
+Some project management skills (set up meetings, create agenda, take notes, follow up, report status)
+Communication up to Sr Director level frequently
+Team structure – they are in cry-review –Current team is 10 DAs and they report up to internal customers (40+ customers – consider them as almost BAs for CapOne’s clients). They provide credit risk info and performance monitoring dashboards to support internal customers. They need someone with strong Python experience, coding for data analysis and Dashboards (tableau). The role is 40% hands on work as a DA, 60% of the time is mentoring team members and managing the team members, quality checks and experience. She is looking for strong DA with some PM experience not the other way around. This person will still need to be very hands on with Data Analysis and mapping.
+Mail: surekha.ithadi7@gmail.com
+9/12/25, 4:14 PM - Raj Marketing: #Hiring for Azure Data Engineer
+Location:Jersey City, NJ/ New York – 5 days onsite role (onsite) Only locals up to 30 miles 
+contract
+
+Need 12+ years
+Only locals (Jersey City) up to 30 miles 
+
+
+If anyone is keeping their options open, please send me an updated resume at sirish.g@avanceservices.com/harshasri.k@avanceservices.us or feel free to connect with me directly
+9/12/25, 4:14 PM - Raj Marketing: Hiring for: hashtag#GCP Data Engineer With hashtag#Telecom domain.
+Location: hashtag#Irving, TX: Onsite 
+Duration: 12+ Months
+
+Must have: hashtag#Telecomdomain hashtag#GCP, hashtag#DataFlow, hashtag#BigQuery, hashtag#CloudStorage, hashtag#DataProc, hashtag#Airflow, Composer, hashtag#Pub/Sub and hashtag#Memory store/ hashtag#Redis
+Programming languages: hashtag#Java, hashtag#Python
+Database: hashtag#Teradata, hashtag#BigQuery
+
+share suitable profiles at: dave@involgix.com
+9/12/25, 4:14 PM - Raj Marketing: Hello Everyone,
+Hope this requirement finds you well!
+
+I'm hashtag#Hiring hashtag#DataEngineer hashtag#Onsite hashtag#C2C hashtag#W2
+
+
+Senior Data Lead with Azure Data Factory (ADF), DataBricks
+Bellevue Washington Onsite
+
+Visa 
+H4EAD
+H1B
+USC
+
+Certifications: Relevant certifications in Snowflake, Azure Data Factory (ADF), DataBricks are a plus.
+
+Skill Requirements
+1. Proficiency in snowflake, including data modeling, querying, and performance optimization.
+2. Strong experience in azure data factory (adf) for data integration and orchestration.
+3. Hands On knowledge of data bricks for data engineering, data processing, and machine learning.
+4. Ability to design, develop, and optimize complex data pipelines for etl processes.
+5. Strong problem-solving skills and the ability to troubleshoot data pipeline issues.
+6. Excellent communication skills to interact with technical and nontechnical stakeholders effectively.
+7. Strong leadership skills to guide and motivate technical teams towards project delivery and success.
+8. Experience in agile methodologies and project management practices for efficient project execution.
+
+Regards
+💌 bhavya.r@avanceservices.com
+9/12/25, 4:14 PM - Raj Marketing: Position: ML/AI Engineer
+Location: Princeton, NJ (Hybrid) 
+
+Tracy@rackerainc.com
+9/12/25, 4:14 PM - Raj Marketing: lisaminent@hanstaffing.com Data Analyst (MDM exp)
+HAN IT Staffing Inc.
+Jersey City, NJ
+9/12/25, 5:14 PM - Raj Marketing: Title: Data Engineer- Lakehouse (PySpark / Databricks / Airflow / AWS)
+ 
+ Location: : – Dallas, TX (Day 1 Onsite)
+ 
+ Duration: - Contract
+ 
+Job Description: 
+ 
+ Role Overview
+ Responsible for designing, developing, and maintaining data pipelines into a Lakehouse architecture to support analytics, reporting, and regulatory needs. Works extensively with PySpark on Databricks, orchestrates workflows with Apache Airflow, and leverages AWS cloud services for storage, compute, and security.
+Key Responsibilities
+Design, Build and optimize ETL/ELT pipelines using PySpark on Databricks.
+Manage Apache Airflow DAGs for scheduling and workflow orchestration.
+Ingest and transform data into Delta Lake (bronze/silver/gold layers).
+Leverage AWS services (S3, EC2, Lambda, IAM) for data integration.
+Implement data modeling, schema enforcement, and governance.
+Monitor and improve pipeline reliability, performance, and cost efficiency.
+Required Skills
+Proficiency in PySpark and Databricks (Delta Lake, clusters, jobs).
+Hands-on with Apache Airflow (DAG design, monitoring).
+Strong in AWS services: S3, EC2, Lambda, IAM.
+Strong SQL and Python for transformations and orchestration.
+Knowledge of Lakehouse architecture (Delta Lake) and data modeling.
+Experience in ETL/ELT and data warehousing best practices.
+
+Please share resume
+akanksha.b@nityo.com
+9/12/25, 5:15 PM - Raj Marketing: raja.s@tekgence.com
+
+Local candidates preferred
+
+Data Analytics AI/ML Engineer
+Tampa, FL / Jersey City, NJ (Onsite)
+Contract Long Term
+
+Job Description:
+Need 9+ years of experienced resource with Data analytics skills including data science, AI, ML and data engineering
+9/12/25, 5:15 PM - Raj Marketing: Job Title: Data Scientist – GenAI
+ Location: Atlanta, GA
+ Experience: 10+ years
+ Type: C2C
+
+Requirements:
+10+ years in Data Science/ML, incl. 3+ years leading teams.
+Hands-on expertise with LLMs (GPT-4, Claude, Mistral, LLaMA), LangChain, LlamaIndex, PyTorch, TensorFlow.
+Strong Python and ML/AI frameworks experience.
+Knowledge of embeddings, semantic search, vector DBs, and AWS/MLOps.
+Excellent leadership, stakeholder management, and communication skills.
+
+BSL Consulting 
+📩 Interested candidates, please share your CV at:
+📧 zubair@bslci.com
+9/12/25, 5:15 PM - Raj Marketing: Hi All,
+I am Ambuj Shalya from TSI . Currently, I am hiring for one of my client. If you are interested, please share your resume at Ambuj.Shalya@tanishasystems.com
+
+Job Role : AWS Data Engineer 
+ Job Location : Mountain View CA (100% Onsite from Day one - 5 Days/ week)
+ Job Type:- Contract
+ 
+ AWS Data Engineer - Privacera , Databrick
+ 
+ The team will be working in one of the following areas:
+ Multi-cloud data exploration
+ Terraform infrastructure-as-code for managing AWS infrastructure and deep integration between enterprise tools (Starburst, Privacera, and Databricks) and services (LDAP, data decryption)
+ Testing user flows for data analysis, processing, and visualization with Python Spark notebooks and SQL running on distributed compute to join data between AWS S3 and GCP Big Query
+ Developing data pipelines in Python Spark or SQL to push structured enterprise tool telemetry to our data lake Fine-grained access control for data exploration
+ Terraform infrastructure-as-code for managing AWS infrastructure and deep integration between enterprise tools (Databricks and Privacera)
+ Evaluating Databricks capabilities to sync Hive, Glue, and Unity Catalogs
+ Evaluating Privacera capabilities or building new capabilities (AWS Lambda with Python) to sync access policies with Unity Catalog
+ Testing user flows for data analysis, processing, and visualization with Python Spark notebooks on distributed compute or Databricks’ serverless SQL runtime
+ 
+ Responsibilities
+ Develop and implement operational capabilities, tools, and processes that enable highly available, scalable, and reliable customer experiences
+ Resolve defects/bugs during QA testing, pre-production, production, and post-release patches
+ Work cross-functionally with various client teams including: product management, analysts, data scientists, and data infrastructure
+ Work with external enterprise support engineers from Databricks, Starburst, and
+ Privacera to resolve integration questions and issues
+ Experience with Agile Development, SCRUM, or Extreme Programming
+9/12/25, 5:15 PM - Raj Marketing: Hi,
+Hope you are doing well !!
+We have urgent requirement for Data Scientist role at Mountain View, CA Location, So please find the JD below and share me the updated Resume.
+
+Only H1B Visa, H4-EAD, L2-EAD & US Citizen Visa, Passport Number Mandatory for Travel History and I-94 Copy
+
+Role Name : Data Scientist
+Location : Mountain View, CA (Day 1 Onsite) – Only local to California candidates
+Experience : 9 Years
+Duration : 12+ Months
+Hire type : Contract 
+
+Job Description:
+Responsibilities
+·       Perform hands-on data analysis and modeling with large data sets
+·       Lead experimental designs and measurement plans
+·       Apply data mining, NLP, and machine learning (both supervised and unsupervised) to improve relevance and personalization algorithms
+·       Work side-by-side with Service Design & Delivery teams, Process Automation teams in designing experiments to improve expert efficiency and performance
+·       Explore new design or technology shifts to determine how they might connect with the customer benefits we wish to deliver
+ Qualifications
+·       Advanced in SQL and a statistical programming language such as Python and/or R
+·       2+ years’ experience in data mining algorithms and statistical modeling techniques such as clustering, classification, regression, decision trees, neural nets, support vector machines, anomaly detection, recommender systems, sequential pattern discovery, and text mining
+·       Expertise in experimental design and Multivariate/A-B testing
+·       Willingness and ability to adapt to rapid business and organizational changes that accompany a high-growth environment
+·       Solid communication skills: Demonstrated ability to explain complex technical issues to both technical and non-technical audiences.
+·       Undergraduate Degree in Quantitative Field, or equivalent experience
+
+
+Looking forward to work with you
+
+Thanks & Regards
+Ram Gupta
+Team Lead
+Nityo Infotech Corp.
+Suite 1285, 666 Plainsboro , NJ
+Email: Ramlakhan.gupta@nityo.com
+9/12/25, 5:15 PM - Raj Marketing: ML OpsArchitect || Piscataway, NJ -3 Days Office
+rekhar@dvgts.com
+9/12/25, 5:15 PM - Raj Marketing: Role: hashtag#Data_Engineer – 
+hashtag#Lakehouse (hashtag#PySpark / hashtag#Databricks / hashtag#Airflow / hashtag#AWS)
+Location: Dallas, TX (Day 1 Onsite)
+Min experience Required-12+ Years
+
+Kindly review the post and share across relevant resumes on rajnish@metrixit.com for consideration. 
+ 
+Job Description: 
+Data Engineer – Lakehouse (PySpark / Databricks / Airflow / AWS)
+Role Overview
+ Responsible for designing, developing, and maintaining data pipelines into a Lakehouse architecture to support analytics, reporting, and regulatory needs. Works extensively with PySpark on Databricks, orchestrates workflows with Apache Airflow, and leverages AWS cloud services for storage, compute, and security.
+Key Responsibilities
+Design, Build and optimize ETL/ELT pipelines using PySpark on Databricks.
+Manage Apache Airflow DAGs for scheduling and workflow orchestration.
+Ingest and transform data into Delta Lake (bronze/silver/gold layers).
+Leverage AWS services (S3, EC2, Lambda, IAM) for data integration.
+Implement data modeling, schema enforcement, and governance.
+Monitor and improve pipeline reliability, performance, and cost efficiency.
+Required Skills
+Proficiency in PySpark and Databricks (Delta Lake, clusters, jobs).
+Hands-on with Apache Airflow (DAG design, monitoring).
+Strong in AWS services: S3, EC2, Lambda, IAM.
+Strong SQL and Python for transformations and orchestration.
+Knowledge of Lakehouse architecture (Delta Lake) and data modeling.
+Experience in ETL/ELT and data warehousing best practices.
+
+Kindly review the post and share across relevant resumes on rajnish@metrixit.com for consideration.
+9/12/25, 5:15 PM - Raj Marketing: POSITION:-Data Analyst
+LOCATION:-Deerfield Beach, FL Hybrid role (LOCALS ONLY)
+DURATION:- 12 Months
+
+INTERVIEW TYPE:- Video
+
+REQUIRED SKILLS:-
+ Strong Python and SQL skills.
+Experience with data validation scripting (not heavy development).
+Understanding of data granularity (e.g., customer vs. dealer level).
+Ability to compare and match results across systems (SQL-based).
+Help build a tool to automate validation across ~200 tables.
+
+Share resume @ shruti@susinfotek.com/shruti@susinfotek.net
+
+hashtag#c2c hashtag#corptocorp hashtag#c2chiring hashtag#vendorlist hashtag#vendormanagement hashtag#c2conly hashtag#benchsales hashtag#benchsalesrecruiter hashtag#usitstaffing hashtag#usitrecruitment
+9/12/25, 5:15 PM - Raj Marketing: #Hiring hashtag#ONLYLOCALS hashtag#C2C_Contract
+Exciting opportunities for hashtag#Contract positions with our top clients! 
+We are looking for talented professionals to fill the following role:
+
+Job Title: AI Architect
+Location: Raritan, NJ (Day-1 onsite)
+Duration: 12+ Months
+
+Interview Mode: Virtual Interview
+
+Please share matching resume to Email: navedkhan@eateam.com
+9/12/25, 5:15 PM - Raj Marketing: Job Title: AI/ML architect 
+Location: Denver, CO - hybrid - 3days on site 
+Locals preferred. 
+
+Job Description:
+We are seeking a GenAI Solution Architect to lead the design and implementation of scalable, secure, and responsible AI/ML solutions. In this role, you’ll bridge business needs with technical execution, architecting backend systems, enabling agentic RAG, and ensuring AI adoption is both innovative and compliant. You’ll work across teams to design cloud-native AI architectures, optimize costs, and embed observability and responsible AI practices into every solution.
+Key Responsibilities
+Design and implement backend architectures for scalable GenAI solutions.
+Build agentic RAG pipelines with strong context management.
+Lead model grounding, fine-tuning, and distillation for enterprise AI.
+Implement observability and monitoring frameworks for AI in production.
+Drive responsible AI practices, aligning with risk and compliance policies.
+Integrate GenAI frameworks, cloud services, and container orchestration.
+Optimize AI deployments for scalability, resilience, and cost efficiency.
+Lead agile project delivery, mentoring technical teams.
+Communicate architectural decisions clearly to both technical and business leaders.
+
+Email- abdul@diligenttec.com
+9/12/25, 5:15 PM - Raj Marketing: Hello Aspirants,
+Onsite : Contract : Data science with ML Ops at San Leandro California
+Note : Please share Local Candidates (Only H1B Visa)
+10+ years of experience in Data Science, with proven exposure to ML Ops practices.
+Strong background in machine learning, statistics, and data analysis.
+Proficient in Python and ML libraries such as scikit-learn, TensorFlow, PyTorch, or similar.
+Experience with ML Ops tools such as MLflow, Kubeflow, SageMaker, Airflow, or Azure ML.
+Familiarity with cloud platforms (AWS, GCP, Azure) for ML deployment and orchestration.
+Experience with Docker, Kubernetes, or similar containerization technologies is a plus.
+Solid understanding of data engineering concepts and how data flows through ML systems.
+Bachelor's or Master’s degree in Computer Science, Data Science, Mathematics, or a related field.
+
+Please inbox me at alan@pcstalent.com 
+Client Delivery Head (PCS)
+9/12/25, 5:15 PM - Raj Marketing: james@kestaffing.com Data Scientist
+KE Staffing
+Charlotte, NC
+9/12/25, 5:15 PM - Raj Marketing: Data Scientist
+Abacus Service Corporation
+ kathy@abacusservice.com
+9/12/25, 5:15 PM - Raj Marketing: raghu.m@sunrisesys.com Data Analyst - IT/Data Analyst III
+Sunrise Systems, Inc.
+Bellevue, WA
+9/12/25, 5:15 PM - Raj Marketing: Data Engineer Enterprise Data Support
+Spiceorb
+New York, NY
+ kasi.m@spiceorb.com
+9/12/25, 5:15 PM - Raj Marketing: Job Title: Senior Data Engineer
+Location:  Remote
+Job Type: Contract
+
+Must-have skills for this role: 
+•       PySpark 
+•       Ab Initio
+•       AWS
+
+Regards
+Yash Saini
+E-mail: yash.saini@recruiter.nlbtech.com
+----------------------------------
+Next Level Business Services, Inc.
+Talent Solutions | Digital Transformation | Data Analytics
+9/12/25, 5:15 PM - Raj Marketing: mohan@synergent.net AI Architect - Raritan, NJ
+Synergent Tech Solutions
+9/15/25, 8:32 AM - Raj Marketing: Job Title: Integration Engineer – FullStack Python (AI Agents, LangGraph, Context Engineering)
+Location:  Atlanta, GA 
+Dallas, TX 
+Seattle, WA (Onsite)
+
+Description:
+
+We are seeking a talented and driven Integration Engineer with a strong FullStack Python background to join our AI solutions team.
+In this role, you will be responsible for building, integrating, and optimizing intelligent systems leveraging AI agents, the LangGraph framework, and advanced context engineering techniques.
+You will work across the stack, collaborating with data scientists, ML engineers, and product teams to deliver scalable, adaptive, and context-aware solutions.
+Key Responsibilities:
+FullStack Development:
+Design, develop, and maintain end-to-end Python applications that interface with AI agents and backend services, ensuring robust, scalable, and maintainable codebases.
+AI Agent Integration:
+Implement and orchestrate autonomous and semi-autonomous AI agents, connecting them with APIs, data sources, and user-facing interfaces.
+LangGraph Utilization:
+Leverage the LangGraph framework to construct, visualize, and manage complex conversational flows and agent interactions.
+Context Engineering:
+Architect and implement systems for dynamic context management, memory, and prompt engineering to optimize agent behavior and user experience.
+System Integration:
+Integrate machine learning models, vector databases, and third-party services, ensuring seamless interoperability across components.
+Collaboration:
+Work closely with cross-functional teams to define requirements, propose technical solutions, and drive successful project delivery.
+Testing & Optimization:
+Develop automated tests, monitor system performance, and continually refine integration points for reliability and efficiency.
+
+Required Skills & Qualifications:
+
+Proven experience with fullstack Python development (FastAPI, Flask, Django, React/Vue/Angular, SQL/NoSQL databases).
+Hands-on experience building and integrating AI agents (LLMs, RAG, multi-agent systems) in production environments.
+Familiarity with the LangGraph framework and agent orchestration patterns.
+Deep understanding of context engineering, including retrieval-augmented generation, prompt design, and session management.
+Experience with cloud platforms (AWS, GCP, Azure), containerization (Docker), and CI/CD pipelines.
+Strong problem-solving skills, attention to detail, and a collaborative mindset.
+Preferred:
+
+Knowledge of advanced ML model serving, vector search, or knowledge graph integration.
+Experience with modern front-end frameworks and data visualization tools.
+Contributions to open-source AI or agent frameworks.
+
+– With Regards,  
+
+
+
+Vamsi Sattaru | US IT Technical Recruiter
+
+Direct number: (832) 857-0962 x 163 (Ext.)
+
+Email ID is: vamsi.s@sritechsolutions.com
+9/15/25, 8:34 AM - Raj Marketing: AI Engineer with AI Governanace Exp with Direct Client at GA- Local pref
+charanjeet@stellarconsulting.com
+9/15/25, 8:36 AM - Raj Marketing: Need of a Data Scientist Business Analyst, Remote
+priya@veritosolutions.com
+9/15/25, 8:37 AM - Raj Marketing: OpenAI Prompt Engineer---Remote----Any visa
+sanjoo@tekpyramids.com
+9/15/25, 8:42 AM - Raj Marketing: Job Title: Integration Engineer – FullStack Python (AI Agents, LangGraph, Context Engineering)
+ Location: 1st Atlanta, GA 2nd Dallas, TX 3rd Seattle, WA (Onsite no remote)
+ 
+Description:
+We are seeking a talented and driven Integration Engineer with a strong FullStack Python background to join our AI solutions team. 
+In this role, you will be responsible for building, integrating, and optimizing intelligent systems leveraging AI agents, the LangGraph framework, and advanced context engineering techniques. 
+You will work across the stack, collaborating with data scientists, ML engineers, and product teams to deliver scalable, adaptive, and context-aware solutions.
+Key Responsibilities:
+ FullStack Development:
+ Design, develop, and maintain end-to-end Python applications that interface with AI agents and backend services, ensuring robust, scalable, and maintainable codebases.
+ AI Agent Integration:
+ Implement and orchestrate autonomous and semi-autonomous AI agents, connecting them with APIs, data sources, and user-facing interfaces.
+ LangGraph Utilization:
+ Leverage the LangGraph framework to construct, visualize, and manage complex conversational flows and agent interactions.
+ Context Engineering:
+ Architect and implement systems for dynamic context management, memory, and prompt engineering to optimize agent behavior and user experience.
+ System Integration:
+ Integrate machine learning models, vector databases, and third-party services, ensuring seamless interoperability across components.
+ Collaboration:
+ Work closely with cross-functional teams to define requirements, propose technical solutions, and drive successful project delivery.
+ Testing & Optimization:
+ Develop automated tests, monitor system performance, and continually refine integration points for reliability and efficiency.
+Required Skills & Qualifications:
+Proven experience with fullstack Python development (FastAPI, Flask, Django, React/Vue/Angular, SQL/NoSQL databases).
+Hands-on experience building and integrating AI agents (LLMs, RAG, multi-agent systems) in production environments.
+Familiarity with the LangGraph framework and agent orchestration patterns.
+Deep understanding of context engineering, including retrieval-augmented generation, prompt design, and session management.
+Experience with cloud platforms (AWS, GCP, Azure), containerization (Docker), and CI/CD pipelines.
+Strong problem-solving skills, attention to detail, and a collaborative mindset.
+Preferred:
+Knowledge of advanced ML model serving, vector search, or knowledge graph integration.
+Experience with modern front-end frameworks and data visualization tools.
+Contributions to open-source AI or agent frameworks.
+
+Please share the suitable resumes to lekha.ch@sritechsolutions.com
+9/15/25, 8:52 AM - Raj Marketing: mukesh@cosmicitsol.com
+
+
+
+Hi
+
+Please share qualified resumes.
+
+Job Title: Data Scientist – AI/ML
+Location: New Jersey | Dallas, TX | Tampa, FL
+9/15/25, 8:53 AM - Raj Marketing: Sr Data Engineer at West Chester - PA (Local to PA Only- F2F Interview)
+ken@heliogic.com
+9/15/25, 9:36 AM - Raj Marketing: Kindly share resumes to jennifer@ampstek.com  
+
+Title: Azure Cloud Data Engineer 
+Location: Richardson, TX (Remote)
+Implementation: Infosys
+Experience : 10 +
+9/15/25, 9:38 AM - Raj Marketing: Role: hashtag#Data_Science & hashtag#ML_Ops_Engineer
+Location: SF Bay Area hashtag#ONLYLocals
+Visa:hashtag#H1B, with hashtag#i94_copy hashtag#passport_number_mandatory hashtag#h4ead ,hashtag#TN , and hashtag#USC
+
+JD:
+
+Develop predictive models using structured/unstructured data across 10+ business lines, driving fraud reduction, operational efficiency, and customer insights.
+Leverage AutoML tools (e.g., Vertex AI AutoML, H2O Driverless AI) for low-code/no-code model development, documentation automation, and rapid deployment
+Develop and maintain ML pipelines using tools like MLflow, Kubeflow, or Vertex AI. 
+Automate model training, testing, deployment, and monitoring in cloud environments (e.g., GCP, AWS, Azure).
+Implement CI/CD workflows for model lifecycle management, including versioning, monitoring, and retraining. 
+Monitor model performance using observability tools and ensure compliance with model governance frameworks (MRM, documentation, explainability)
+Collaborate with engineering teams to provision containerized environments and support model scoring via low-latency APIs
+Qualifications
+Strong proficiency in Python, SQL, and ML libraries (e.g., scikit-learn, XGBoost, TensorFlow, PyTorch).
+Experience with cloud platforms and containerization (Docker, Kubernetes).
+Familiarity with data engineering tools (e.g., Airflow, Spark) and ML Ops frameworks.
+Solid understanding of software engineering principles and DevOps practices.
+Ability to communicate complex technical concepts to non-technical stakeholders.
+
+ 
+ 
+Regards,
+ 
+Janani || KK Associates LLC
+SR Technical Recruiter 
+Email Id: janani.p@kksoftwareassociates.com
+9/15/25, 9:38 AM - Raj Marketing: Looking for DATA SCIENTIST ( Junior )
+4 years to 6 years 
+
+Qualifications & Skills 
+
+∙Bachelor’s or Master’s in Data Science, Computer Science, Statistics, or related 
+field. 
+∙Strong knowledge of Python, R, SQL, and data visualization tools (Tableau, 
+Power BI, matplotlib). 
+∙Experience with machine learning frameworks (TensorFlow, PyTorch, Scikit-
+learn). 
+∙Familiarity with cloud platforms (Azure ML, AWS SageMaker, GCP Vertex 
+AI). 
+∙Knowledge of big data tools (Hadoop, Spark, Kafka). 
+∙Strong statistical and analytical thinking. 
+Send your resume on Ankit.dey@datacoresystems.com
+9/15/25, 9:38 AM - Raj Marketing: Very Urgent Hiring!!!
+ 
+Job Title: Snowflake Data Engineer (Only Ex-Apple Candidate)
+Location: Austin, TX (Only Local Candidate)
+Job Type: Contract (Onsite)
+Visa: USC and H1B Only
+ 
+Must have Skills:
+✅ Snowflake Solution Design
+✅ Advanced SQL (joins, views, cursors)
+✅ ETL & Slowly Changing Dimensions (SCD)
+✅ Python (PyPandas, Airflow)
+ 
+Please share with me your resume at: sanchit.verma@diverselynx.com
+9/15/25, 9:38 AM - Raj Marketing: 🚀 Job Title: Data Engineer
+ 📍 Location: Richmond, VA (Onsite – No Remote)
+ 💰 Rate: $55/hr on C2C
+ 🎯 Openings: 10 Positions
+ 🏦 Client: Banking Domain
+ 🧑‍💻 Experience Required: Strong expertise in Python, AWS, and PySpark
+
+Job Description
+We are seeking Data Engineers with expertise in Python, AWS, and PySpark to join our client in the Banking Domain. The ideal candidates will design, build, and optimize large-scale data pipelines and work closely with cross-functional teams to support business-critical data initiatives.
+
+Key Responsibilities
+Develop, maintain, and optimize scalable data pipelines using PySpark and Python.
+Work with AWS cloud services for data storage, processing, and orchestration.
+Collaborate with business stakeholders and analysts to understand data requirements.
+Implement best practices in data modeling, ETL, and performance tuning.
+Ensure data quality, reliability, and security in all workflows.
+Troubleshoot and resolve issues in production pipelines.
+Required Skills & Qualifications
+Proven hands-on experience with Python, AWS (S3, Glue, EMR, Lambda, Redshift, etc.), and PySpark.
+Strong background in data engineering, ETL processes, and large-scale distributed systems.
+Prior experience in the banking or financial services domain preferred.
+Excellent problem-solving and debugging skills.
+Strong communication and collaboration abilities.
+
+Interview Process
+In-Person Interview Required at one of the following locations:
+McLean, VA
+Richmond, VA
+Dallas, TX
+
+Submission Requirements
+For work permit holders, please submit the following along with the resume for verification:
+DL/State ID
+Passport Number
+Date of Birth (for I-94 verification)
+
+If interested, please send your details to afiyam@cliff-services.com
+9/15/25, 10:06 AM - Raj Marketing: Hello hashtag#recruiters
+ 
+hashtag#c2c hashtag#w2 Highly Priority Requirements
+ 
+Please find the below roles and share your candidate resume to shivakumar@bestpegasus.com
+ 
+Role: Sr Data Analyst with Snowflake and Tableau EXP (5 Years of Financial Domain Exp must)
+Location: Las Vegas, NV
+Client: Intuit
+Experience: 9+ years
+Must Have: SQL, SAS, Python/Pyspark
+Mandatory: Candidates should have Hands of Experience on Snowflake 
+strong knowledge on using dashboard skills using Tableau, Pyspark
+9/15/25, 10:06 AM - Raj Marketing: Hiring hashtag#AI hashtag#LLM hashtag#MLEngineer
+Note: Face to face interview
+
+Role: ML/LLM/Prompt Engineer with Python (AI Agents, Lang Graph)
+Location: (Atlanta, GA) Or (Dallas, TX) Or (Seattle, WA)
+ 
+Skills: Python, Lang Graph, cloud platforms
+
+Please share related and updated CV to bellow mentioned Email
+Naidu.kovagapu@kodeva.com
+9/15/25, 10:06 AM - Raj Marketing: HI
+Dear Bench Sales Recruiters,
+Hope you are doing great!!
+I am updating my vendor list for my daily C2C requirements. Kindly mention your email id in the comment box so I can add you to my distribution list and send you the requirements on a regular basis. you can send your hotlist on akshay@magicforce.us
+
+Job Title 1:-MLOPS Engineer
+Location: Orlando, FL
+Duration: 12+ months
+Start Date: ASAP
+Experience : 10+
+Required Skill's: Terraform, Databricks, MLflow, TFX, LLMs
+9/15/25, 10:06 AM - Raj Marketing: #hashtag#Hiring for Sr. AWS Data Engineer with Snowflake Experience at Remote locations. Please send only Senior resumes at sudheer.b@accionlabs.com
+9/15/25, 11:10 AM - Raj Marketing: Data Science and ML Ops Engineer
+
+San Francisco, CA (Onsite)
+
+Need Local candidates only.
+
+Key Responsibilities
+
+Develop predictive models using structured/unstructured data across 10+ business lines, driving fraud reduction, operational efficiency, and customer insights.
+Leverage AutoML tools (e.g., Vertex AI AutoML, H2O Driverless AI) for low-code/no-code model development, documentation automation, and rapid deployment
+Develop and maintain ML pipelines using tools like MLflow, Kubeflow, or Vertex AI. Automate model training, testing, deployment, and monitoring in cloud environments (e.g., GCP, AWS, Azure).
+Implement CI/CD workflows for model lifecycle management, including versioning, monitoring, and retraining.
+Monitor model performance using observability tools and ensure compliance with model governance frameworks (MRM, documentation, explainability)
+ 
+
+Minimum Skills Required:
+
+Strong proficiency in Python, SQL, and ML libraries (e.g., scikit-learn, XGBoost, TensorFlow, PyTorch).
+Experience with cloud platforms and containerization (Docker, Kubernetes).
+Familiarity with data engineering tools (e.g., Airflow, Spark) and ML Ops frameworks.
+Solid understanding of software engineering principles and DevOps practices.
+Ability to communicate complex technical concepts to non-technical stakeholders.
+ 
+
+ 
+
+Thanks & Regards;
+
+Kartikey Singh
+
+Senior Account Manager
+
+People Integra LLC
+
+Email: kartikey.singh@peopleintegra.com
+
+www.peopleintegra.com
+9/15/25, 11:11 AM - Raj Marketing: Data Science and ML Ops Engineer
+
+San Francisco, CA (Onsite)
+
+Contract
+
+
+Need Local candidates only
+
+ 
+
+Key Responsibilities
+
+Develop predictive models using structured/unstructured data across 10+ business lines, driving fraud reduction, operational efficiency, and customer insights.
+Leverage AutoML tools (e.g., Vertex AI AutoML, H2O Driverless AI) for low-code/no-code model development, documentation automation, and rapid deployment
+Develop and maintain ML pipelines using tools like MLflow, Kubeflow, or Vertex AI. Automate model training, testing, deployment, and monitoring in cloud environments (e.g., GCP, AWS, Azure).
+Implement CI/CD workflows for model lifecycle management, including versioning, monitoring, and retraining.
+Monitor model performance using observability tools and ensure compliance with model governance frameworks (MRM, documentation, explainability)
+Collaborate with engineering teams to provision containerized environments and support model scoring via low-latency APIs
+ 
+
+Minimum Skills Required:
+
+Strong proficiency in Python, SQL, and ML libraries (e.g., scikit-learn, XGBoost, TensorFlow, PyTorch).
+Experience with cloud platforms and containerization (Docker, Kubernetes).
+Familiarity with data engineering tools (e.g., Airflow, Spark) and ML Ops frameworks.
+Solid understanding of software engineering principles and DevOps practices.
+Ability to communicate complex technical concepts to non-technical stakeholders.
+ 
+
+ 
+
+Thanks & Regards
+
+Priya Aggarwal
+
+Senior Technical Recruiter at People Integra LLC
+
+Email Id: Priya.aggarwal@peopleintegra.com
+9/15/25, 11:11 AM - Raj Marketing: 1. Role: Azure Data Engineer with ETL/ELT tools like ADF, Informatica , Talend
+Exp: 12+ Years ("PP Num is Mandatory")
+Location: Fremont, CA (Only Locals and F2F Interview)
+
+If you have any matched profile, kindly share the resumes to below email
+ mahesh.babu@akshaya-inc.com
+9/15/25, 11:11 AM - Raj Marketing: Job Title : AI Engineer
+Location :: Westlake Village, CA onsite 
+Duration :: Contract 
+
+Please Share Resume To Rounak.kumar@siriinfo.com 
+
+Description:
+Experience requested: 10 & Above
+ 
+Key Responsibilities
+Shaping the Future with AI Agents: Architect, develop, and deploy AI agentic systems and multi-agent frameworks that automate complex workflows and enable intelligent decision-making. You will focus on building robust, scalable solutions using cutting-edge AI orchestration tools.
+Driving End-to-End Solutions: Own the entire lifecycle of our agentic solutions, from initial design and prototyping to deployment and maintenance. You'll manage multiple project streams, collaborating with cross-functional teams to overcome challenges and deliver significant business value.
+Leading from the Front: Mentor and guide a team of engineers and developers, fostering a collaborative environment that encourages innovation, accountability, and continuous improvement.
+Pioneering Agentic Solutions: Architect and build powerful AI agent applications, leveraging platforms like AWS Bedrock, LangChain, and other cutting-edge cloud technologies to create intelligent workflows, automate tasks, and enable sophisticated, goal-driven systems.
+Building Strong Partnerships: Collaborate with internal and external stakeholders, including infrastructure, business teams, and technology partners, ensuring alignment throughout the project lifecycle.
+9/15/25, 11:11 AM - Raj Marketing: Data Engineer (Contract | Hybrid – 2 days onsite)
+📍 Locations: Southfield, MI / Princeton, NJ / San Francisco, CA / Santa Clara, CA / Austin, TX
+We’re hiring a Data Engineer to build next-gen data systems for LLM & AI-driven applications.
+Responsibilities:
+Implement agent memory systems (vector DBs, session context).
+Build data agents for validation, anomaly detection & compliance.
+Optimize real-time pipelines (Kafka, Flink) for low-latency & reliability.
+Requirements:
+Hands-on with vector DBs (Pinecone, Weaviate, FAISS).
+Strong in streaming pipelines & data quality frameworks (Great Expectations, Deequ).
+Familiarity with LLM memory architectures.
+Preferred: Experience with RAG architectures & embedding optimization.
+📌 Job Type: Contract | Mode: Hybrid (2 days onsite)
+👉 Apply now and be part of the future of AI & Data Engineering!
+hashtag#DataEngineer hashtag#AI hashtag#MachineLearning hashtag#VectorDB hashtag#Kafka hashtag#Flink hashtag#GreatExpectations hashtag#RAG hashtag#LLM hashtag#TechJobs hashtag#Hiring
+
+Reach me at sourabh@tanishasystems.com
+9/15/25, 11:11 AM - Raj Marketing: Job Title: hashtag#Data_Science_Manager_with_expertise_in_Generative_AI
+Location: Atlanta, GA
+Experience: 12+ years
+Type: C2C
+Domain: hashtag#Insurance_Must
+
+Requirements:
+12+ years in Data Science/ML, incl. 3+ years leading teams.
+Hands-on expertise with LLMs (GPT-4, Claude, Mistral, LLaMA), LangChain, LlamaIndex, PyTorch, TensorFlow.
+Strong Python and ML/AI frameworks experience.
+Knowledge of embeddings, semantic search, vector DBs, and AWS/MLOps.
+Excellent leadership, stakeholder management, and communication skills.
+
+📩 Interested candidates, please share your CV at:
+📧 zubair@bslci.com
+9/15/25, 11:11 AM - Raj Marketing: 🚀 We’re Hiring: Data Engineers
+ 📍 Locations: Southfield, MI | Princeton, NJ | San Francisco, CA | Santa Clara, CA | Austin, TX (Hybrid – 2 days onsite)
+ 📑 Contract Opportunity
+Are you passionate about data engineering for AI-driven applications? Join us to design cutting-edge agent memory systems and optimize data pipelines powering the next generation of LLMs.
+What You’ll Do:
+ 🔹 Implement agent memory systems (vector DBs, session context, long-term state)
+ 🔹 Develop data agents for schema validation, anomaly detection & compliance
+ 🔹 Optimize real-time pipelines for low-latency & high reliability
+What We’re Looking For:
+ ✔ Experience with vector DBs (Pinecone, Weaviate, FAISS)
+ ✔ Strong background in streaming/real-time pipelines (Kafka, Flink)
+ ✔ Familiarity with AI data quality frameworks (Great Expectations, Deequ)
+ ✔ Ability to design memory architectures for LLM-driven apps
+Nice to Have:
+ ✨ Knowledge of RAG architectures & embedding optimization
+📧 Interested? Send your resume to nkumar@tanishasystems.com
+9/15/25, 11:11 AM - Raj Marketing: If interested, Please share resume at sharvari.ingale@nityo.com
+Title: Data Engineer 
+Location: Eden Prairie, MN (Onsite)- local profiles
+Skills:
+Strong in Python
+Experience with data engineering – Tools ADF, Databricks, Spark, Azure function, python data libraries ( numpy, pandas etc)
+Proficient in developing RESTful and SOAP web services
+9/15/25, 11:11 AM - Raj Marketing: 🚀 Exciting Job Opportunity – 
+
+Are you a MlOps Engineer looking for a new challenge?
+
+🔹 Job Title: MlOps Engineer (12+ years profiles)
+🔹 Skills: AWS and DevOps
+🔹 Location: Dallas TX(Hybrid) 
+
+💥 Strong profiles are acceptable for relocation.
+
+If you or someone you know fits the bill, please send your updated profile to: 📧 sharma.vishal@net2source.com
+9/15/25, 11:11 AM - Raj Marketing: Role: Data Engineer
+***Looking for Ex-Capital One only, no other resume will not consider***
+Must need local to Chicago IL, McLean VA and Richmond VA
+***Relocation will not consider***
+
+open for C2C
+
+Must Have
+• AWS(EMR/Glue, S3, Lambda, Cloudwatch), Python/Java, Spark, Databricks, SQL, Bash)
+• Python use: scripting, building new data pipelines (not app dev)
+Data warehousing experience (Snowflake)
+• APIs
+• Agile engineering practices & JIRA usage
+
+Interested consultant please share your updated resume to Deepak@cognisofttech.com
+9/15/25, 11:11 AM - Raj Marketing: AI-ML Lead- Milpitas, CA- Onsite Day 1
+yaswanth.a@nityainc.com
+9/15/25, 11:11 AM - Raj Marketing: Hiring! MLOps Architect || Piscataway, NJ _ Hybrid
+vikas@dvgts.com
+9/15/25, 11:11 AM - Raj Marketing: Please share Resumes to mazhar.shaik@datacapitalinc.com
+
+Need these details:
+
+Visa-?
+DOB-Year-?
+Relocation -?
+Share Passport No and DL copy
+
+Role: AI/ML Operations Engineer
+Location :Reston,VA or Philadelphia PA -Onsite /Fully
+
+Job Description:
+
+* Experience in AI Development, MLOps, or a similar role with a focus on AI/ML operations. 
+* Proficiency in Python for scripting, automation, and backend development.
+ • Hands-on experience with agentic tools or frameworks (e.g., LangChain, AutoGen, or similar concepts for building autonomous agents). 
+* Solid experience integrating AI agents with various data sources, including Elasticsearch, SQL and NoSQL databases, as well as platforms like Jira, Confluence (Wiki), and Git 
+* Demonstrable experience with AWS operational support, including a deep understanding of core AWS services.
+ • Proficiency in Infrastructure as Code (IaC) using either Terraform or Ansible. • Experience with CI/CD pipelines and version control systems (e.g., Git).
+ • Familiarity with containerization technologies (e.g., Docker, Kubernetes). 
+* Strong communication and collaboration abilities, with the capacity to explain complex technical concepts to diverse audiences. 
+* Ability to work independently and as part of a cross-functional team in a fast-paced environment.
+9/15/25, 11:11 AM - Raj Marketing: Data Engineer with Java and Spark -- C2C -- Wilmington, DE
+Thanks & Regards,
+Balamurali - VY Systems Inc
+Email: balamurali@vysystems.jobs
+9/15/25, 11:11 AM - Raj Marketing: Hi connections. Hope you're all doing good. 
+
+🚀 We’re Hiring: Snowflake Developer (Data Engineer) – Contract (C2C , W2)
+📍 Location: Initially Remote
+
+🔹 Must-Have Skills
+💻 Strong expertise in Python & PySpark for custom ETL/ELT development
+❄️ Advanced hands-on experience with Snowflake – SnowSQL, Snowpipe, Streams, Snowpark
+🗄️ Proficiency in SQL & DBT for building ELT architectures
+☁️ Strong knowledge of AWS environment (Glue, S3, Lambda, etc.)
+📊 8+ years of Data Engineering experience, with 4+ years in Snowflake
+🔹 Key Responsibilities
+🏗️ Design & implement scalable data pipelines and architectures for analytics/reporting
+📐 Develop & optimize Snowflake data models, schemas, relationships, and metadata
+🔄 Build & maintain ETL/ELT pipelines using DBT, Apache Airflow, PySpark, Snowpipe
+🧮 Write complex SQL transformations, stored procedures, and Python UDFs
+⚡ Work on Snowpipe Streaming & warehouse optimization for performance tuning
+🤝 Collaborate with cross-functional teams to ensure data quality, governance, scalability
+
+🔹 Nice-to-Have
+🌐 Experience with cloud-native data platforms & integrations
+📑 Familiarity with data governance frameworks & best practices
+🗣️ Strong communication skills with ability to work in agile teams
+
+⚠️ Important Notes
+❌ This position is not open to Green Card holders
+✅ All candidates must provide:
+Full Name
+Date of Birth (DOB)
+Passport Number (for I94/I95 validation)
+
+📩 To Apply / For More Details
+ 
+ 📧 Email: raghuramr@knackhook.com
+9/15/25, 11:21 AM - Raj Marketing: Hi,
+Greeting of the Day!!
+
+Please look at the role below and let me know if you would be interested or have a consultant on the bench or any references.
+
+ 
+
+Rate: $50/hr on C2C (Max) and Local Candidate only NO Relocation
+
+ 
+
+Job Title        :  AWS Data Engineer
+
+Location        :  Hartford, CT (Local Candidates Only)
+
+Duration       :  12+ Months Long-term Contract (C2C)
+
+Client              :  TCS
+
+ 
+
+Responsibilities:
+
+·       Should have handled atleast one end to end ETL/Data lake build in AWS using AWS services like Glue, Lambda, Redshift etc
+
+·       Experience in Design, development, Testing and production support of AWS ETL & Datawarehouse applications
+
+·       Exposure to AWS Services like Stepfunction, Dynamodb, Athena, CloudFormation
+
+·       Experience in handling production support activities like production job monitoring etc.
+
+·       Strong analytical skills and ability to provide creative solutions, leveraging latest technologies wherever is possible.
+
+·       Strong customer communication, especially while in handling production issues and engage required stakeholders for resolution.
+
+ 
+
+ 
+
+--
+
+Thank you & regards,
+
+ 
+
+Umang
+
+Sr. US IT Recruiter
+
+Realtek Consulting, LLC
+
+Umang@realtekconsulting.net
+
+US Address : 90 East Halsey Road Ste# 326, Parsippany NJ 07054
+9/15/25, 12:01 PM - Raj Marketing: rkumari@encore-c.com
+
+
+
+ Sr Data Engineer
+Location: Bellevue, WA
+9/15/25, 12:01 PM - Raj Marketing: Position: Lead Data Analyst (Locals only)
+Type: Contract
+Location: Atlanta, GA (locals only)
+ 
+Work Mode: hashtag#onsite hashtag#onsitejobs
+ 
+Must Have: hashtag#lead hashtag#dataanalyst hashtag#python hashtag#sql
+ 
+If anyone interested in this position, please reach me out.
+nikhil.chauhan@quantumworldit.com
+9/15/25, 12:01 PM - Raj Marketing: Position: AI Developer 
+Location: Redmond, WA (Onsite – 3 days in a week)
+
+
+Strong hands-on proficiency with development, strong on python, strong on ML concepts and familiarity with agentic frameworks. 
+
+
+Feel free to reach out to me at himanshu@metrixit.com
+9/15/25, 12:01 PM - Raj Marketing: harikrishna.t@3ktechnologies.com
+
+
+
+Job title: Data Engineer
+Location : Remote
+9/15/25, 12:01 PM - Raj Marketing: vikas@dvgts.com
+
+
+
+Hi,
+
+Hope you are doing good!
+
+ 
+
+Role: ML/Ops Architect
+
+Location: Piscataway, NJ - -3 Days Office
+9/15/25, 12:01 PM - Raj Marketing: #Data Scientist – hashtag#AI/hashtag#ML 
+📍 Location: hashtag#Dallas, hashtag#TX (Onsite)
+ 📅 Duration: Long-term contract
+We are seeking a highly skilled Data Scientist with expertise in Artificial Intelligence & Machine Learning to join our client’s team in Dallas, TX. This role requires strong hands-on technical expertise, problem-solving skills, and the ability to deliver scalable AI/ML solutions.
+Key Responsibilities:
+✅ Design, develop, and deploy AI/ML models for real-world business problems
+ ✅ Work with structured and unstructured data for predictive and prescriptive analytics
+ ✅ Build scalable pipelines for model training, validation, and deployment
+ ✅ Collaborate with cross-functional teams – data engineers, product owners, and business stakeholders
+ ✅ Apply NLP, deep learning, and computer vision techniques where applicable
+ ✅ Present insights and model outcomes to leadership in a clear, data-driven way
+Required Skills & Experience:
+🔹 5+ years of experience as a Data Scientist (AI/ML focus)
+ 🔹 Strong in Python, TensorFlow, PyTorch, Scikit-learn
+ 🔹 Experience with SQL, Spark, Databricks
+ 🔹 Familiarity with cloud platforms (AWS, Azure, or GCP)
+ 🔹 Strong statistical modeling & feature engineering skills
+ 🔹 Excellent communication and stakeholder management
+📧 Apply/Share Profiles: Kamesh@dataqinc.com
+9/15/25, 12:01 PM - Raj Marketing: venkat.g@savi-tech.com
+
+
+
+Gen AI Developer
+Tampa, FL (Onsite)
+9/15/25, 12:01 PM - Raj Marketing: shreyajeet.tiwari@stellarconsulting.com
+
+
+
+Dear Partners,
+
+Currently working on AI Platform and Automation Engineer Lead in Alpharetta GA role for one of our direct client. Please share me the qualified candidates for C2C.
+
+Job Title: AI Governance Engineer
+
+Location: Atlanta, GA
+9/15/25, 12:01 PM - Raj Marketing: We are looking for GCP Data Engineer - Mountain View CA (Onsite)  - Contract (USA)
+
+
+If you are interested, kindly share your updated resume to dhanasekaran@eitprofessionals.com
+9/15/25, 12:01 PM - Raj Marketing: Now Hiring: AWS Data Engineer – Dallas, TX (Hybrid)
+
+We're looking for a skilled AWS Data Engineer to join our client's team in Dallas, TX. This is a hybrid role (3 days onsite) and open to both local and non-local candidates with 8 to 12 years of experience.
+
+🔸 Job Title: AWS Data Engineer
+🔸 Location: Dallas, TX (Hybrid – 3 days in office)
+🔸 Experience: 8–12 years
+🔸 Interview Mode: In-Person
+🔸 Key Skills:
+- AWS Services
+- Python / PySpark
+- Advanced SQL
+
+If you have strong experience in data pipelines, cloud migration, and testing ETL processes, we'd love to hear from you!
+
+Send your resume to: shree@usitrecruiters.net
+9/15/25, 12:06 PM - Raj Marketing: Hi
+
+Hope you are doing Good, 
+
+I am Aman Kundu from Tanisha Systems Inc . We are hiring for one the top best client . Please share me your profile if you are interested for the position. 
+
+Title: Azure AI Engineer
+
+Location: Remote (Only EST/CST Time Zone)
+
+Duration: Contract
+ 
+
+Job Description:
+
+5+ years in software engineering, machine learning, or cloud development.
+Technical Skills:
+
+Proficiency in Python or C#
+Experience with REST APIs, SDKs, and Azure AI tools (e.g., Azure Cognitive Service, Azure AI Search, Azure Document Intelligence and Azure Bot Service).
+Experience in ReactJS, NodeJS knowledge
+AI & Automation:
+
+Prior experience working with AI-powered tools and automation platforms like Microsoft Copilot Studio, Azure AI Studio, and Azure AI Foundry.
+Development Methodologies:
+
+Familiarity with Agile and Scrum practices.
+Soft Skills:
+
+Excellent problem-solving, communication, and collaboration skills.
+Good to have:
+
+Experience with LLM evaluation, prompt engineering, and retrieval-augmented generation (RAG).
+Knowledge of OCR, text classification, and semantic search.
+Proficiency with one or more PDF parsing libraries
+Knowledge of DevOps practices, including CI/CD pipelines and infrastructure automation.
+ 
+
+ 
+
+Thanks & Regards
+Aman Kundu
+Assistant Account Manager
+Tanisha Systems Inc
+Email: Aman.kundu@tanishasystems.com
+Address:99 Wood Ave South Suite # 308,Iselin, NJ 08830
+9/15/25, 12:23 PM - Raj Marketing: ***H1B/H4EAD along with PP no***
+***Must have healthcare experience***
+
+
+Role: Data Engineer—10+ years would be great
+Location: Nashville, TN- Remote
+
+ 
+ 
+Job Description:
+Looking for data engineer with cloud and platform services expertise, programming language Python, SQL, Java and data modelling/warehousing experience.
+Provides expert content/professional leadership on complex Engineering assignments/projects. 
+Designs and develops a consolidated, conformed enterprise data warehouse and data lake which store all critical data across Customer, Provider, Claims, Client, and Benefits data. 
+Designs, develops, and implements methods, processes, tools and analyses to sift through large amounts of data stored in a data warehouse or data mart to find relationships and patterns. 
+Participates in the delivery of the definitive enterprise information environment that enables strategic decision-making capabilities across enterprise via an analytics and reporting. 
+Exercises considerable creativity, foresight, and judgment in conceiving, planning, and delivering initial.
+ Uses deep professional knowledge and acumen to advise functional leaders. 
+Focus on providing thought leadership within Information Management but works on reprojects, which require understanding of business. 
+Recognized internally as a subject matter expert.
+
+
+share resume to nidhi.s@syntegraglobal.com
+9/15/25, 12:23 PM - Raj Marketing: Azure AI Engineer
+Location: Preferred Cleveland; Remote candidates also accepted  (EST/CST)
+
+Overall – 7+ years
+ 
+JD
+Experience:
+5+ years in software engineering, machine learning, or cloud development.
+Technical Skills:
+Proficiency in Python or C#
+Experience with REST APIs, SDKs, and Azure AI tools (e.g., Azure Cognitive Service, Azure AI Search, Azure Document Intelligence and Azure Bot Service).
+Experience in ReactJS, NodeJS knowledge
+AI & Automation:
+Prior experience working with AI-powered tools and automation platforms like Microsoft Copilot Studio, Azure AI Studio, and Azure AI Foundry.
+Development Methodologies:
+Familiarity with Agile and Scrum practices.
+Soft Skills:
+Excellent problem-solving, communication, and collaboration skills.
+Good to have:
+Experience with LLM evaluation, prompt engineering, and retrieval-augmented generation (RAG).
+Knowledge of OCR, text classification, and semantic search.
+Proficiency with one or more PDF parsing libraries
+Knowledge of DevOps practices, including CI/CD pipelines and infrastructure automation.
+
+
+Please share the resume to kumars@swanktek.com
+9/15/25, 12:23 PM - Raj Marketing: ML/Ops Architect
+Piscataway, NJ - -3 Days Office
+Client : Fiserv
+
+Key Responsibilities:
+• MLOps Platform Design: Architect end-to-end MLOps solutions to streamline machine learning workflows from experimentation to production deployment.
+• Framework Expertise: Implement and customize MLOps platforms and frameworks such as Kubeflow, Metaflow, Ray, MLflow, and Azure ML to meet organizational needs.
+• Tool Evaluation: Evaluate, benchmark, and select appropriate MLOps tools and frameworks based on project requirements, scalability, and cost-effectiveness.
+• Pipeline Automation: Design automated CI/CD pipelines for machine learning models, ensuring smooth transition from development to production.
+• Monitoring & Governance: Implement robust monitoring, logging, and governance practices for deployed machine learning models to ensure reliability and compliance.
+• Collaboration: Work closely with data scientists, ML engineers, and DevOps teams to define workflows and ensure operational excellence.
+• Scalability & Optimization: Ensure scalability and performance of MLOps solutions, optimizing resource utilization on cloud and on-premise environments.
+• Cloud Integration: Integrate MLOps workflows with cloud platforms such as AWS, Azure, or GCP.
+• Experiment Tracking: Design systems for efficient tracking of model experiments, hyperparameter tuning, and versioning.
+• Model Lifecycle Management: Oversee the lifecycle of machine learning models, including training, serving, monitoring, and retraining workflows.
+• Knowledge Sharing: Provide technical leadership and guidance to teams on best practices for MLOps implementation and adoption.
+• Industry Trends: Stay updated with the latest advancements in MLOps tools, frameworks, and methodologies to ensure cutting-edge solutions.
+
+Share me the suitable resumes to rekhar@dvgts.com
+9/15/25, 12:23 PM - Raj Marketing: Hi,
+Hope you are doing well,
+I have urgent openings for Below Role
+
+ Gen AI Full Stack Developer
+ Location: Tampa, FL **LOCAL CANDIDATES ONLY**
+ (Hybrid schedule - 2 days onsite / 3 days remote)
+ Duration: 6 months
+ 
+ Proficiency in ReactJS, NodeJS, TypeScript, Python, and SQL.
+ Experience with LangChain or LangGraph for AI/LLM integration.
+ Strong understanding of REST APIs, NoQL
+ Proficiency in writing complex SQL queries.
+ Experience with data modeling, ETL pipelines, and working with relational and NoSQL databases.
+ Experience working in cross-functional, self-managed teams.
+ Excellent communication and collaboration skills.
+ Ability to work autonomously and take full ownership of deliverables
+
+Name:- Sunil Kumar
+Title:- Talent Acquisition Specialist
+Email: sunil.kumar@tekgence.com
+9/15/25, 12:26 PM - Raj Marketing: Hello,
+
+I am looking for senior data scientists
+
+10+ years of IT experience. At least 5 years of US onshore experience).
+
+Should have experience in using RAG and LLM models.
+
+These are Hybrid opportunities – use this requirement, send only the best candidates so that even you could see momentum in the requirement.
+
+ 
+
+Share resumes with me as soon as possible.
+
+ 
+
+____________________________________________________________________________
+
+Pranav Chala | Account Executive Manager 
+
+Dataquad Inc | www.dataqinc.com
+
+6351 Preston Rd, STE 100, Frisco 75034, Texas
+
+ 
+
+pranav.chala@dataqinc.com | Linkedin
+9/15/25, 12:55 PM - Raj Marketing: ravula.sai@avanceservices.us AI/ML Integration Engineer- Python
+Avance Consulting
+Atlanta, GA
+9/15/25, 12:55 PM - Raj Marketing: Position: Azure Data Engineer
+Location: Seattle, WA [Onsite]
+Only Locals in Washington location or within 50miles
+
+Apply now or refer someone from your network!
+Vinay.k@quadranttechnologies.com
+9/15/25, 12:55 PM - Raj Marketing: suresh@gacsol.com
+
+
+
+Role Name: Leaf Data Engineer 
+Location: West Chester, PA - onsite only.
+9/15/25, 12:55 PM - Raj Marketing: anilkumar.p@3ktechnologies.com
+
+
+
+Job title: Data Engineer
+Location : Remote
+9/15/25, 12:55 PM - Raj Marketing: deepakn@arborteksys.com
+dhananjayp@arborteksys.com Data Sceintist_ Dallas, TX_(F2F Interview)
+Sripen
+Dallas, TX
+9/15/25, 12:55 PM - Raj Marketing: Title: hashtag#LeadData Engineer with hashtag#Telecom domain experience. 
+ Location: hashtag#Denver, CO- hashtag#Onsite
+ Exp: 12+ Years experience 
+
+ Must have: hashtag#Shell scripting, hashtag#Python, hashtag#SQL (Snowflake), hashtag#AWS S3.
+ Solid hashtag#DataWarehouse and hashtag#ETL/ hashtag#ELT background, hashtag#Networking.
+
+Reach me at albert@involgix.com
+9/15/25, 12:55 PM - Raj Marketing: 🚀 We’re Hiring: Azure Data Engineer (Databricks & Unity Catalog) 🚀
+📍 Location: Cincinnati, OH (Onsite)
+ ⏳ Duration: Long Term
+ 🎥 Interview Mode: Video
+
+We’re looking for an experienced Data Engineer (10+ years) with strong expertise in Azure Databricks (Unity Catalog) and PySpark to join our team.
+🔑 Must Have Skills:
+Databricks (primary data processing tool)
+PySpark for transformation & analysis
+Azure Data Factory & Azure Storage
+SQL & NoSQL (DB2)
+Informatica Data Cloud Management
+✨ Preferred Skills:
+Excel automation
+MQ messaging systems
+QMetry (testing/QA)
+JIRA, Confluence, OneDrive
+
+Share resume - arun.s@amaze-systems.com
+9/15/25, 12:55 PM - Raj Marketing: share your resume at : Deeksha@techtalentsol.com
+
+hashtag#Role: Lead Data Engineer
+hashtag#Experience: 5-8 Years /10-12 Years ( 2 hashtag#positions )
+hashtag#Location: New York City, NY (Remote)
+
+hashtag#Job hashtag#Description:
+hashtag#Must hashtag#Have:
+- DBT Core
+- Snowflake and Python
+- AWS Airflow
+- Container services (Docker)
+- Terraform
+
+hashtag#GoodtoHave:
+- BI tooling experience (Power BI or Tableau)
+- Understanding of Agile processes (Kanban or Jira)
+
+We are seeking a highly skilled individual for this role.
+9/15/25, 12:55 PM - Raj Marketing: Role -Sr Data Engineer 
+ Location: Bellevue, WA( Onsite ) 
+Hire Type: Contract
+Mandatory Skills: Cribl and Vector
+Please share the resume at sumit.r@eateam.com
+9/15/25, 12:55 PM - Raj Marketing: AI Architect|| REMOTE
+vinod@stglobaltech.com
+9/15/25, 12:55 PM - Raj Marketing: Hello,
+kindly share profile for below role.
+shweta@techtalentsol.com
+
+hashtag#GENUINE
+hashtag#REMOTE
+hashtag#EST ONLY
+
+Role : Lead Data Engineer
+Location - NEW YORK CITY, NY (Remote)
+
+Job Description:
+Must Have : DBT Core , Snowflake and Python, AWS Airflow , Container services(Docker) , Terraform 
+Good to Have : BI tooling experience(Power BI or Tableau), understanding of Agile processes( Kanban or Jira) .
+ 
+We need really strong person as this position.
+9/15/25, 12:55 PM - Raj Marketing: amardeep@peopleintegra.com
+
+
+
+Greetings from People Integra..!!!
+
+  
+
+Hope you are doing well!
+
+ 
+
+My name is Amardeep and I work for People Integra Inc, this company is a leading IT Staffing organization.
+
+You seem like a good fit for this role, so I wanted to get in touch with you after finding your resume on a job portal. Could you please send me an updated copy of your resume, along with your expectation for an hourly or annual salary and the best time to call you to discuss this further.
+
+ 
+
+Position:  Data Science and ML Ops Engineer
+
+Location: San Francisco, CA (Onsite)
+9/15/25, 12:55 PM - Raj Marketing: nitish.kumar@quantumworldit.com
+
+
+
+Position: Data Engineer (Local profiles only)
+
+Location: Hartford, CT -
+9/15/25, 12:55 PM - Raj Marketing: Position: AI / GenAI Engineer
+Location: Remote
+Exp: 10+ years
+
+Skills- Python, LLM, Langchain, OpenAI, RAG, Vector DB, AI Services.
+
+Regards,
+Vivek Kumar
+Vivek.kumar@tanishasystems.com
+9/15/25, 12:55 PM - Raj Marketing: 🚀 Hiring: Data Science & ML Ops Engineer - Contract
+ 📍Location: SF Bay Area ONLY  (  CA  -Attach state id ) 
+
+Rate : $60 on C2C - GC not work 
+
+Exp: 10+ years 
+
+Note : Strong experience in understanding of Google/Azure and Spark/Python and MLOPs
+ 
+ 📩
+ Interested? Send resumes to yovan@envisiontechsol.com
+9/15/25, 12:55 PM - Raj Marketing: Role: AI/ML Lead
+Location: Milpitas, CA -- Onsite Day 1
+
+12 years experience candidates | PP NO Mandate 
+
+Strong proficiency in Python and relevant AI/ML libraries and frameworks (e.g., TensorFlow, PyTorch, scikit-learn, Hugging Face).
+ •  Demonstrable experience with Large Language Models (LLMs) and their application in various contexts, including prompt engineering and fine-tuning.
+ •  experience in building and deploying AI agent systems or similar autonomous systems. Familiarity with agentic frameworks (e.g., LangChain, LangSmith, LangServe, Chainlit, LangGraph, Llama Index, AutoGPT, Semantic Kernel) is highly desirable.
+
+Share resume to sriraj.c@nityainc.com
+9/15/25, 12:55 PM - Raj Marketing: Lead Data Analyst
+Atlanta, GA – Onsite – Locals
+12+ months
+
+Please share resume to Dilip@sourcemantra.com with LinkedIn ID
+9/15/25, 12:55 PM - Raj Marketing: Hello Everyone,
+ 
+We have an urgent requirement on C2C/W2/1099
+
+1. Role: Azure Data Engineer with ETL/ELT tools like ADF, Informatica , Talend
+Exp: 12+ Years ("PP Num is Mandatory")
+Location: Fremont, CA (Only Locals and F2F Interview)
+
+If you have any matched profile, kindly share the resumes to below email gouse.shaik@akshaya-inc.com
